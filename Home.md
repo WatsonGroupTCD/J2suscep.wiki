@@ -18,13 +18,13 @@ Welcome to the J2suscep wiki!
 <h3>2. Suscep </h3>
 <ul>
   <li><A HREF="2a_introduction.htm"><strong>2a. Introduction</strong></A>   </li>
-  <li><strong><a href="2a_theory.htm">2b. Theory</a></strong>
-  <li><strong><A HREF="2b_basic_details.htm">2c. Basic Details</A></strong></li>
-  <li><strong><A HREF="2c_for_users.htm">2d. For Users</A></strong></li>
-  <li><strong><A HREF="2d_example.htm">2e. Example Input Files</A></strong></li>
-  <li><strong><A HREF="2e_output_file_description.htm">2f. Description of Output File</A></strong></li>
-  <li><strong><A HREF="2f_limitations.htm">2g. Limitations</A></strong></li>
-  <li><strong><A HREF="2g_developers.htm">2h. For Developers</A></strong>  </li>
+  <li><strong><a href="2b_theory.htm">2b. Theory</a></strong>
+  <li><strong><A HREF="2c_basic_details.htm">2c. Basic Details</A></strong></li>
+  <li><strong><A HREF="2d_for_users.htm">2d. For Users</A></strong></li>
+  <li><strong><A HREF="2e_example.htm">2e. Example Input Files</A></strong></li>
+  <li><strong><A HREF="2f_output_file_description.htm">2f. Description of Output File</A></strong></li>
+  <li><strong><A HREF="2g_limitations.htm">2g. Limitations</A></strong></li>
+  <li><strong><A HREF="2h_developers.htm">2h. For Developers</A></strong>  </li>
   </ul>
 </li>
 <h3><strong><a href="refs.htm">3. References</a></strong><a href="refs.htm"></a></h3>
