@@ -85,8 +85,8 @@ combinations of M<sub>s</sub> values for the paramagnetic centres.</p>
 <p><b>7.	Kron_del:</b> This function is used to determine the value of the kronecker delta function.</p>
 <p><b>8.	Diag:</b> This helper subroutine is used for matrix diagonalisation using the LAPACK library.</p>
 <p><b>9.	Zeeman:</b> This subroutine adds the Zeeman term to the elements of the Hamiltonian matrix.</p>
-<p><b>10.	Suscep_calc:</b> This subroutine defines the B matrix (eq. <a href="2b_theory.htm#twenty_one" class="showTip twenty_one">21</a>), 
-calculates the matrix of coefficients (C matrix, eq. <a href="2b_theory.htm#twenty_two" class="showTip twenty_two">22</a>) 
+<p><b>10.	Suscep_calc:</b> This subroutine defines the B matrix (eq. <a href="2b_theory#twenty_one" class="showTip twenty_one">21</a>), 
+calculates the matrix of coefficients (C matrix, eq. <a href="2b_theory#twenty_two" class="showTip twenty_two">22</a>) 
 and then calculates the temperature dependence of susceptibility.</p>
 
 <p></p>
