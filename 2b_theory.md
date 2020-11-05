@@ -7,7 +7,7 @@ for each magnetic centre. If a magnetic centre has N unpaired electron, then the
 to –N/2; the consecutive values differing from each other by unity (total (N+1) values).</p>
 
 <p><b>Hamiltonian:</b> Only the two major contributors – the isotropic exchange term and the Zeeman term – to the Hamiltonian have been taken into consideration.</p>
-<p>Isotropic Exchange term:<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Boca1" class="showTip Boca1">Boca1</a>]</font>  </p>
+<p>Isotropic Exchange term:<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Boca1" class="showTip Boca1">Boca1</a>]</font>  </p>
 
 <p align="center"><img src="img/two.jpg" alt="eq. 2"><br /></p>
 <p>where <i>J<sub>AB</sub></i> is the coupling constant between the magnetic centres A and B, <i>I</i> and <i>J</i> represent the particular M<sub>s</sub> terms in the basis elements 
@@ -19,7 +19,7 @@ that <i>S&#770<sub>A</sub>.S&#770<sub>B</sub></i> operate on and</p>
 <p align="center"><img src="img/four_six.jpg" alt="eq. 4-6"><br /></p>
 <br>
 
-<p>Zeeman term:<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Boca1" class="showTip Boca1">Boca1</a>]</font> </p>
+<p>Zeeman term:<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Boca1" class="showTip Boca1">Boca1</a>]</font> </p>
 <p align="center"><img src="img/seven.JPG" alt="eq. 7"><br /></p>
 <p>Here <i>B&#8407</i> represents the applied magnetic field, g<sub>A</sub> is the gyromagnetic tensor and μ<sub>B</sub> is the unit Bohr Magneton.</p>
 
@@ -35,11 +35,11 @@ the magnetic field and the gyromagnetic tensor along a given direction. The effe
 
 <p>The eigenvalues ε<sub>i</sub>  and hence the energy levels of the various magnetic states are obtained by the diagonalisation of the Hamiltonian matrix. 
 Once the eigenvalues are obtained, it can be used to plot the magnetic susceptibility with respect to temperature. To calculate the magnetic susceptibility, 
-the Van Vleck equation is used which is:<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Kahn" class="showTip Kahn">Kahn</a>]</font> </p>
+the Van Vleck equation is used which is:<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Kahn" class="showTip Kahn">Kahn</a>]</font> </p>
 <p align="center"><img src="img/eleven.JPG" alt="eq. 11"><br /></p>
 <p>where <i>ϵ<sub>i</sub><sup>(1)</sup></i> and <i>ϵ<sub>i</sub><sup>(2)</sup></i> are the first and second derivative of energy with respect to the magnetic induction, μ<sub>0</sub> 
 is the permeability of free space, N<sub>A</sub> is the Avogadro’s number, <i>k</i> is the Boltzmann constant and <i>T</i> is the temperature. </p>
-<p>By Taylor expansion, the eigenvalues can be represented as:<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Boca" class="showTip Boca">Boca</a>]</font> </p>
+<p>By Taylor expansion, the eigenvalues can be represented as:<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Boca" class="showTip Boca">Boca</a>]</font> </p>
 
 <p align="center"><img src="img/twelve.JPG" alt="eq. 12"><br /></p>
 <p>with</p>
