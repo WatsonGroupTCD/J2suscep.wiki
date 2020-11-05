@@ -2,13 +2,13 @@
 
 <h2>Example Input File for "File 1"</h2>
 <p>To understand the construction of the input files, let us take the example of a {Mn<sub>6</sub>} coordination complex shown in the figure below.
-<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Tandon" class="showTip Tandon">Tandon</a>]</font>  </p>
+<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Tandon" class="showTip Tandon">Tandon</a>]</font>  </p>
 
 <p align="center"><img src="img/mn6.jpg" alt="Mn6 structure"><br /><b><i>Structure of the {Mn<sub>6</sub>} complex. Colour scheme: Mn (dark blue), P (pink), Cl (green), C (black), 
 N (blue) and O (red). Hydrogen atoms have been removed for clarity.</i></b></p>
  
 <p>The Mn centres in this complex interact with each other via the phosphonate ligands and the central Cl<sup>-</sup> ion. 
-Each Mn centre in this complex has 1 trans- and 4 cis- neighbours and one requires 2 J-values to account for these cis- and trans- interactions between Mn centres.<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Tandon" class="showTip Tandon">Tandon</a>]</font>   </p>
+Each Mn centre in this complex has 1 trans- and 4 cis- neighbours and one requires 2 J-values to account for these cis- and trans- interactions between Mn centres.<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Tandon" class="showTip Tandon">Tandon</a>]</font>   </p>
 <p>The Hamiltonian for this complex can written as follows:</p>
 <center> <font face="Courier New, Courier, monospace" size="-2">&nbsp;&nbsp;&nbsp;&nbsp;</font>H&#770 = -2J<sub>1</sub>[&lt;s<sub>1</sub>.s<sub>4</sub>&gt; + 	
 &lt;s<sub>2</sub>.s<sub>5</sub>&gt; + &lt;s<sub>3</sub>.s<sub>6</sub>&gt;] -2J<sub>2</sub>[&lt;s<sub>1</sub>.s<sub>2</sub>&gt; + 	
