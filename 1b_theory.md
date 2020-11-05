@@ -10,7 +10,7 @@ configurations for this complex are (2<sup>6</sup> =) 64 out of which a maximum 
 
 <p>For any system with more than 3 paramagnetic centres, the number of configurations that are available are more than 
 that required to calculate all coupling constants. This can be used to our advantage since we can model more states than required. 
-This allows us to remove any dependence of the calculated coupling constants on the states modelled.<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Cremades" class="showTip Cremades">Cremades</a>], [<a href="refs.htm#Cremades1" class="showTip Cremades">Cremades1</a>], [<a href="refs.htm#Rajeshkumar" class="showTip Rajeshkumar">Rajeshkumar</a>], [<a href="refs.htm#Vignesh" class="showTip Vignesh">Vignesh</a>], [<a href="refs.htm#Tandon" class="showTip Tandon">Tandon</a>]</font>  
+This allows us to remove any dependence of the calculated coupling constants on the states modelled.<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Cremades" class="showTip Cremades">Cremades</a>], [<a href="refs#Cremades1" class="showTip Cremades">Cremades1</a>], [<a href="refs#Rajeshkumar" class="showTip Rajeshkumar">Rajeshkumar</a>], [<a href="refs#Vignesh" class="showTip Vignesh">Vignesh</a>], [<a href="refs#Tandon" class="showTip Tandon">Tandon</a>]</font>  
 However, depending upon the size of the system and the number of states modelled, one can end up with a large number of sets of 
 solutions (coupling constants) which have to be averaged in some sensible way. 
 This problem has been addressed in this code.</p>
@@ -31,8 +31,8 @@ repeated until self-consistency is obtained. </p>
 
 <p>The coupling constants obtained this way are then used to further determine the energy of all the possible electronic states (2<sup>0.5x</sup> for 
 x paramagnetic centres). To achieve this, the Heisenberg Dirac van Vleck Hamiltonian (H&#770 = -2 &sum;<sub>i>j</sub> J<sub>ij</sub>s<sub>i</sub>s<sub>j</sub>) is used.
-<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Heisenberg" class="showTip Heisenberg">Heisenberg</a>], [<a href="refs.htm#Dirac" 
-class="showTip Dirac">Dirac</a>], [<a href="refs.htm#Vanvleck" class="showTip Vanvleck">Vanvleck</a>]</font>  
+<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Heisenberg" class="showTip Heisenberg">Heisenberg</a>], [<a href="refs#Dirac" 
+class="showTip Dirac">Dirac</a>], [<a href="refs#Vanvleck" class="showTip Vanvleck">Vanvleck</a>]</font>  
 The spin operator value for each paramagnetic centre is determined by taking an average of the spin operator value in the different electronic states that 
 is provided as input. Two electronic states are considered to be degenerate if the difference in the energy between the two is less than 1 cm<sup>-1</sup>.</p>
 
