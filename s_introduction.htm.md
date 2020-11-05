@@ -2,8 +2,8 @@
 <p>Briefly, this code calculates the temperature dependence of magnetic susceptibility for a given system for which the exchange coupling constants have been determined. 
 The following Hamiltonian is used to fulfil this purpose:<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Boca" class="showTip Boca">Boca</a>]</font>  </p> 
 <br>
-
-<p align="center"><img src="img/one.jpg" alt="eq. 1"><br /></p>
+![eq. 1](https://github.com/WatsonGroupTCD/J2suscep/tree/master/wiki_img/one.jpg)
+<p align="center"><img src="https://github.com/WatsonGroupTCD/J2suscep/tree/master/wiki_img/one.jpg" alt="eq. 1"><br /></p>
 
 <p>where <i>J<sub>AB</sub></i> is the coupling constant between the magnetic centres A and B, <i>I</i> and <i>J</i> represent the particular M<sub>s</sub> terms in the basis elements that the 
 <i>S&#770<sub>A</sub>.S&#770<sub>B</sub></i> term operates on <i>B&#8407</i> represents the applied magnetic field, g<sub>A</sub> is the gyromagnetic tensor and μ<sub>B</sub> is the unit 
