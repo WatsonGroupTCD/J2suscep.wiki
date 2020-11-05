@@ -5,7 +5,7 @@
 <p>To understand the construction of the input files, let us take the example of a {Mn<sub>6</sub>} coordination complex shown in the figure below.
 <font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Tandon" class="showTip Tandon">Tandon</a>]</font>  </p>
 
-<p align="center"><img src="wiki_img/mn6.jpg" alt="Mn6 structure"><br /><b><i>Structure of the {Mn<sub>6</sub>} complex. Colour scheme: Mn (dark blue), P (pink), Cl (green), C (black), 
+<p align="center"><img src="img/mn6.jpg" alt="Mn6 structure"><br /><b><i>Structure of the {Mn<sub>6</sub>} complex. Colour scheme: Mn (dark blue), P (pink), Cl (green), C (black), 
 N (blue) and O (red). Hydrogen atoms have been removed for clarity.</i></b></p>
  
 <p>The Mn centres in this complex interact with each other via the phosphonate ligands and the central Cl<sup>-</sup> ion. 
