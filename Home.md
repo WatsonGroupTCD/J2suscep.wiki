@@ -1,6 +1,4 @@
 Welcome to the J2suscep wiki!
-Welcome to the EJ_Calc wiki!
-
 
 <h1>J2suscep - Documentation</h1>
 <h2>Table of Contents</h2>
