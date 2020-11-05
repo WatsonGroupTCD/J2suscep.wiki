@@ -5,8 +5,8 @@
 <p>2.	init.f90: declares all the global variables, reads the input files and initializes the global variable using the information obtained from the input files.</p>
 <p>3.	modul_lib.f90: builds up the Hamiltonian based on the definition obtained from the input file. It further forms different combinations of the equations and solves them using LAPACK routines. The average of all the valid sets of j-values and the standard deviations for each J-value is also determined using this module.</p>
 <p>4.	enrg_frm_jval.f90: calculates the energy of the all spin states using the Heisenberg Dirac van Vleck Hamiltonian (H&#770 = -2 &sum;<sub>i>j</sub> J<sub>ij</sub>s<sub>i</sub>s<sub>j</sub>).
-<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Heisenberg" class="showTip Heisenberg">Heisenberg</a>], [<a href="refs.htm#Dirac" 
-class="showTip Dirac">Dirac</a>], [<a href="refs.htm#Vanvleck" class="showTip Vanvleck">Vanvleck</a>]</font>  </p> 
+<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Heisenberg" class="showTip Heisenberg">Heisenberg</a>], [<a href="refs#Dirac" 
+class="showTip Dirac">Dirac</a>], [<a href="refs#Vanvleck" class="showTip Vanvleck">Vanvleck</a>]</font>  </p> 
 <br>
 <br>
 
