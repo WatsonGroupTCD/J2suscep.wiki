@@ -1,13 +1,3 @@
-<html>
-<head>
-<title>ej_calc Reference List</title></head>
-<body>
-<style>
-h1 {text-align: center;}
-h2 {text-align: center;}
-h3 {text-align: center;}
-</style>
-
 <h1>References</h1>
 <table border="1">
 <tr><td valign="top">Boca</td><td>Boca, R., in <i>Temperature dependence of magnetic susceptibility</i>, <i>Theoretical foundations of molecular magnetism</i>, Amsterdam; Elsevier, Oxford, 1999, 315-344.</td></tr>
