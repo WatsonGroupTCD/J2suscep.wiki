@@ -4,7 +4,7 @@ Welcome to the J2suscep wiki!
 <h2>Table of Contents</h2>
 <h3> 1. EJ_Calc </h3>
 <ul>
-  <li><A HREF="1a_introduction.htm"><strong>1. Introduction</strong></A>   </li>
+  <li><A HREF="1a_introduction.htm"><strong>1a. Introduction</strong></A>   </li>
   <li><strong><a href="1b_theory.htm">1b. Theory</a></strong>
   <li><strong><A HREF="1c_basic_details.htm">1c. Basic Details</A></strong></li>
   <li><strong><A HREF="1d_for_users.htm">1d. For Users</A></strong></li>
