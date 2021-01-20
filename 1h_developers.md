@@ -149,7 +149,7 @@ The following subroutines form part of this module:</p>
   </tr>
   <tr>
     <td class="tg-0lax"> enrg_tb_slvd2 </td>
-    <td class="tg-0lax"> copy of the array ‘enrg_tb_slvd’. </td>
+    <td class="tg-0lax"> (for ej_calc_form only) copy of the array ‘enrg_tb_slvd’. </td>
   </tr>
   <tr>
     <td class="tg-0lax"> loc_jval </td>
@@ -165,7 +165,7 @@ The following subroutines form part of this module:</p>
   </tr>
   <tr>
     <td class="tg-0lax"> jval_tb_solvd2 </td>
-    <td class="tg-0lax"> copy of the array ‘jval_tb_solvd’. </td>
+    <td class="tg-0lax"> (for ej_calc_form only) copy of the array ‘jval_tb_solvd’. </td>
   </tr>
 </tbody>
 </table>
