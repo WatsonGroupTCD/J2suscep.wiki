@@ -1,3 +1,4 @@
+<html><head></head><body>
 <h1>For Developers</h1>
 
 <p>The key global variables in this code are defined below:</p>
