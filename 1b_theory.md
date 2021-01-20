@@ -1,3 +1,4 @@
+<html><head></head><body>
 <h1>Theory</h1>
 
 <p></p>
