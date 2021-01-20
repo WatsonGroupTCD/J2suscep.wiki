@@ -2,7 +2,7 @@
 <h1>Example Input Files</h1>
 
 
-<h2>Example Input File for "File 1"</h2>
+<h2>Example Input File for "File 1".inp </h2>
 <p>To understand the construction of the input files, let us take the example of a {Mn<sub>6</sub>} coordination complex shown in the figure below.
 <font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Tandon" class="showTip Tandon">Tandon</a>]</font>  </p>
 
