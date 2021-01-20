@@ -1,3 +1,4 @@
+<html><head></head><body>
 <h1>Introduction</h1>
 <p>Briefly, this code calculates coupling constants using the following Hamiltonian:
 <font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Heisenberg" class="showTip Heisenberg">Heisenberg</a>], [<a href="refs#Dirac" 
