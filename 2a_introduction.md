@@ -1,3 +1,4 @@
+<html><head></head><body>
 <h1>Introduction</h1>
 <p>Briefly, this code calculates the temperature dependence of magnetic susceptibility for a given system for which the exchange coupling constants have been determined. 
 The following Hamiltonian is used to fulfil this purpose:<font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Boca" class="showTip Boca">Boca</a>]</font>  </p> 
