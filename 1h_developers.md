@@ -43,8 +43,8 @@ class="showTip Dirac">Dirac</a>], [<a href="refs#Vanvleck" class="showTip Vanvle
     <td class="tg-0lax"> stores the number of sets of spin density available which is the total number of lines in the spin density file. </td>
   </tr>
   <tr>
-    <td class="tg-0lax"> try, try1 &nbsp;</td>
-    <td class="tg-0lax"> these in combination help in keeping the program running just in case there is an equation set is encountered that cannot be solved. </td>
+    <td class="tg-0lax"> try &nbsp;</td>
+    <td class="tg-0lax"> this helps in keeping the program running just in case there is an equation set is encountered that cannot be solved. </td>
   </tr>
   <tr>
     <td class="tg-0lax"> poss_comb </td>
@@ -260,10 +260,6 @@ The main local variables used in this module are as follows:</p>
   </tr>
 </thead>
 <tbody>
-  <tr>
-    <td class="tg-0lax"> tot_avg </td>
-    <td class="tg-0lax">   stores the average value of each coupling constant and is used by the module ‘energy_frm_jval.f90’.   </td>
-  </tr>
   <tr>
     <td class="tg-0lax"> singul </td>
     <td class="tg-0lax">   stores the location of singular sets of equations identified by ej_calc_form. It essentially stores the data in the file singul.      </td>
