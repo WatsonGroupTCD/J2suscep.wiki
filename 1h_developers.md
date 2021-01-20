@@ -10,7 +10,7 @@
 class="showTip Dirac">Dirac</a>], [<a href="refs#Vanvleck" class="showTip Vanvleck">Vanvleck</a>]</font>  </p> 
 <br>
 
-<p>A detailed breakdown is provided below.</p>
+<p>A detailed breakdown of each module is provided below.</p>
 
 <h3>init.f90</h3>
 <p>This module defines all the global variables.</p>
