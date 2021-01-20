@@ -9,8 +9,6 @@
 <font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Heisenberg" class="showTip Heisenberg">Heisenberg</a>], [<a href="refs#Dirac" 
 class="showTip Dirac">Dirac</a>], [<a href="refs#Vanvleck" class="showTip Vanvleck">Vanvleck</a>]</font>  </p> 
 <br>
-<br>
-
 
 <p>A detailed breakdown is provided below.</p>
 
