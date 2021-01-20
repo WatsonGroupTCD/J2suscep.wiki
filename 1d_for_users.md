@@ -1,3 +1,4 @@
+<html><head></head><body>
 <h1>For Users</h1>
 
 
@@ -10,14 +11,14 @@
 
 
 <br>
-<p>(ii)	This is followed by the execution of ej_calc as:</p>
-<pre>./ej_calc ”file 1” “file 2”</pre>
+<p>(ii)	This is followed by the execution of ej_calc_spin as:</p>
+<pre>./ej_calc_spin ”file 1” “file 2”</pre>
 <br>
 
 
 <p>“file 1” is the file containing the definition of the Hamiltonian.</p>
 <p>“file 2” is the file containing the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
-<p>The details about the coupling constants are printed in the files “file 1”_form.txt and “file 1”.txt for ej_calc_form and ej_calc respectively.</p>
+<p>The details about the coupling constants are printed in the files “file 1”_form.txt and “file 1”.txt for ej_calc_form and ej_calc_spin respectively.</p>
 <p>The details of the format for file 1 and file 2 and an example of each are provided in the following discussion.</p>
 <p></p>
 
