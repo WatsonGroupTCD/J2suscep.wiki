@@ -12,7 +12,6 @@ class="showTip Dirac">Dirac</a>], [<a href="refs#Vanvleck" class="showTip Vanvle
 <br>
 
 
-<h2>ej_calc_form</h2>
 <p>A detailed breakdown is provided below.</p>
 
 <h3>init.f90</h3>
@@ -111,6 +110,10 @@ class="showTip Dirac">Dirac</a>], [<a href="refs#Vanvleck" class="showTip Vanvle
     <td class="tg-0lax"> jval_trkr </td>
     <td class="tg-0lax"> stores all the computed sets of j-values. </td>
   </tr>
+  <tr>
+    <td class="tg-0lax"> singul </td>
+    <td class="tg-0lax">   (for ej_calc_spin only) stores the location of singular sets of equations identified by ej_calc_form. It essentially stores the data in the file singul.      </td>
+  </tr>
 </tbody>
 </table>
 <br>
@@ -184,11 +187,11 @@ be larger than 50 cm<sup>-1</sup> for a given set of equations, details about th
 j-values one is looking for) spin states from n (or more accurately n-1) spin states. </p>
 <p><b>4.	simul_solv:</b> This subroutine is also a helper subroutine for the subroutine ‘solv’. It checks if there are any identical pair of equations which will 
 automatically make the whole set singular. If such pairs are not found, then a solution is calculated using the LAPACK library routine dgesv.</p>
-<p><b>5.	simul_solv1:</b> This subroutine is also a helper subroutine for the subroutine ‘solv’. It calculates the solution for the same set of equations that were 
+<p><b>5.	simul_solv1:</b> (for ej_calc_form only) This subroutine is also a helper subroutine for the subroutine ‘solv’. It calculates the solution for the same set of equations that were 
 considered solvable by simul_solv using the LAPACK library routine dgesvx which looks further for sets of equations close to singularity. The reason why this is used 
 only for the sets which are found to be solvable by dgesv because it is more computationally expensive (The speed gain in keeping simul_solv and simul_solv1 has not 
 been determined and considering that this code can still solve ~1,000,000 sets of equations within minutes, it was not considered worth doing). </p>
-<p><b>6.	soln_chk:</b> This subroutine makes sure that the code does not get stuck on any set of equations. </p>
+<p><b>6.	soln_chk:</b> (for ej_calc_form only) This subroutine makes sure that the code does not get stuck on any set of equations. </p>
 <p><b>7.	avrg_calcs:</b> This subroutine calculates the average of all the valid set of solutions. </p>
 <p><b>8.	std_dev:</b> This subroutine calculates the standard deviation for all the valid set of solutions. </p>
 <p><b>9.	std_dev1:</b> This subroutine checks if all the valid j-value sets are within 3 standard deviations or not and if they are not, they are removed. </p>
@@ -243,45 +246,9 @@ The main local variables used in this module are as follows:</p>
 <p><b>4.	swap:</b> This is a helper subroutine for the subroutine ‘sort’. </p>
 <p><b>5.	prnt:</b> This subroutine prints the sorted energies in the nrg_frm_jval file. </p>
 <p><b>6.	update_spin:</b> This is a helper subroutine for the subroutine ‘all_poss_spins’ for cycling through all possible spin configurations.</p>
+<p><b>7.	std_dev2d:</b> (for ej_calc_spin only) calculates the standard deviation for the spin operator values that are used to calculate the energy of all spin states.</p>
 <br>
 <br>
-
-<h2>ej_calc</h2>
-<p>As mentioned previously, this is similar to ej_calc_form. The differences are pointed out below</p>
-
-<h3>init.f90</h3>
-<p>This subroutine declares two additional arrays:</p>
-
-<table class="tg">
-<thead>
-  <tr>
-    <th class="tg-amwm"> Array </th>
-    <th class="tg-amwm"> Function </th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td class="tg-0lax"> singul </td>
-    <td class="tg-0lax">   stores the location of singular sets of equations identified by ej_calc_form. It essentially stores the data in the file singul.      </td>
-  </tr>
-</tbody>
-</table>
-<br>
-
-<h3>modul_lib.f90</h3>
-<p>The subroutines simul_solv1 and soln_chk are not used here. The subroutine solv is different from that in ej_calc_form. 
-It forms all possible sets of equations and solves them using the subroutine simul_solv (which uses the LAPACK subroutine dgesv). 
-There are no checks for singularity. Only those sets that are determined as non-singular by the array singul are solved.</p>
-<br>
-
-<h3>enrg_frm_jval.f90</h3>
-<p>This module contains an additional subroutine std_dev2d which calculates the standard deviation for the spin operator 
-values that are used to calculate the energy of all spin states.</p>
-<p></p>
-
-
-
-
 
     
 </body></html>
