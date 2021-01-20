@@ -1,7 +1,7 @@
 <html><head></head><body>
 <h1>Basic Details</h1>
 
-<p>This code has been written in FORTRAN 2008. It requires one input file (.inp) that specifies the following:</p>
+<p>This code has been written in FORTRAN 2008. It requires one input (.inp) file that specifies the following:</p>
 <p>1.	Number of paramagnetic centres in the system.</p>
 <p>2.	The number of unpaired electrons on each centre. </p>
 <p>3.	The coupling behaviour between these centres and the coupling strength.</p>
