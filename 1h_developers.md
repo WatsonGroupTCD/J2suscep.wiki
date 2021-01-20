@@ -1,3 +1,4 @@
+<html><head></head><body>
 <h1>For Developers</h1>
 <h2>Workflow</h2>
 <p>Both ej_calc_form before ej_calc are quite similar in their workings. The code, in both cases is divided into 4 modules:</p>
