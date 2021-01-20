@@ -12,6 +12,11 @@ the 'arch' subdirectory. </p>
 and suscep codes and place the generated executables (ej_calc_form, ej_calc_spin, suscep) 
 in the 'bin' directory outside the 'src' directory.</p>
 
+<h2>Unit Tests</h2>
+<p>The 'test' directory contains tests to validate the proper compilation of the code.
+To run the tests, type 'make'. This will run some of the short tests. To run some of 
+the longer tests, type 'make large'. To run all tests, type 'make all.'</p>
+
 <p></p>
 
 
