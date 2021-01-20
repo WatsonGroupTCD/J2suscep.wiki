@@ -4,8 +4,8 @@
 <p>This code has been written in FORTRAN 2008 and has two executables – ej_calc_form and ej_calc_spin. 
 The calculation of coupling constants using spin densities requires the use of both executables and the execution of ej_calc_form should 
 be followed by execution of ej_calc_spin. Each executable requires two input files – one specifying the Hamiltonian for the system under study 
-and another that contains the definition of spin operator (i.e. the spin density) for each paramagnetic centre and the energy of the system 
-in the given spin state.</p>
+(.inp file) and another that contains the definition of spin operator (i.e. the spin density) for each paramagnetic centre and the energy 
+of the system in the given spin state.</p>
 
 
 <p>The executable ej_calc_form makes use of formal spin values to determine the j-values while ej_calc_spin uses the actual value of spin operators 
