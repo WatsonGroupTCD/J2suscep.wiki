@@ -1,3 +1,4 @@
+<html><head></head><body>
 <h1>References</h1>
 <table border="1">
 <tr><td valign="top">Boca</td><td>Boca, R., in <i>Temperature dependence of magnetic susceptibility</i>, <i>Theoretical foundations of molecular magnetism</i>, Amsterdam; Elsevier, Oxford, 1999, 315-344.</td></tr>
