@@ -2,17 +2,17 @@
 <h1>For Developers</h1>
 <h2>Workflow</h2>
 <p>The ej_calc code, is divided into 4 modules:</p>
-<p>1.	main.f90: controls the flow of the code.</p>
-<p>2.	init.f90: declares all the global variables, reads the input files and initializes the global variable using the information obtained from the input files.</p>
-<p>3.	modul_lib.f90: builds up the Hamiltonian based on the definition obtained from the input file. It further forms different combinations of the equations and solves them using LAPACK routines. The average of all the valid sets of j-values and the standard deviations for each J-value is also determined using this module.</p>
-<p>4.	enrg_frm_jval.f90: calculates the energy of the all spin states using the Heisenberg Dirac van Vleck Hamiltonian (H&#770 = -2 &sum;<sub>i>j</sub> J<sub>ij</sub>s<sub>i</sub>s<sub>j</sub>).
+<p>1.	main.F90: controls the flow of the code.</p>
+<p>2.	init.F90: declares all the global variables, reads the input files and initializes the global variable using the information obtained from the input files.</p>
+<p>3.	modul_lib.F90: builds up the Hamiltonian based on the definition obtained from the input file. It further forms different combinations of the equations and solves them using LAPACK routines. The average of all the valid sets of j-values and the standard deviations for each J-value is also determined using this module.</p>
+<p>4.	enrg_frm_jval.F90: calculates the energy of the all spin states using the Heisenberg Dirac van Vleck Hamiltonian (H&#770 = -2 &sum;<sub>i>j</sub> J<sub>ij</sub>s<sub>i</sub>s<sub>j</sub>).
 <font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs#Heisenberg" class="showTip Heisenberg">Heisenberg</a>], [<a href="refs#Dirac" 
 class="showTip Dirac">Dirac</a>], [<a href="refs#Vanvleck" class="showTip Vanvleck">Vanvleck</a>]</font>  </p> 
 <br>
 
 <p>A detailed breakdown of each module is provided below.</p>
 
-<h3>init.f90</h3>
+<h3>init.F90</h3>
 <p>This module defines all the global variables.</p>
 
 <table class="tg">
@@ -117,7 +117,7 @@ class="showTip Dirac">Dirac</a>], [<a href="refs#Vanvleck" class="showTip Vanvle
 <br>
 <br>
 
-<h3>modul_lib.f90</h3>
+<h3>modul_lib.F90</h3>
 <p>This module contains all the subroutines required to calculate all the possible sets of j-values and determine the valid ones based on standard deviation. 
 The following subroutines form part of this module:</p>
 <p><b>1.	jvals:</b> This subroutine will determine the S1S2 terms and which of these terms comes under a given j-value.</p>
@@ -200,8 +200,8 @@ been determined and considering that this code can still solve ~1,000,000 sets o
 <br>
 
 
-<h3>enrg_frm_jval.f90</h3>
-<p>This module calculates the energy of the spin states using the coupling constants calculated by modul_lib.f90. 
+<h3>enrg_frm_jval.F90</h3>
+<p>This module calculates the energy of the spin states using the coupling constants calculated by modul_lib.F90. 
 The main local variables used in this module are as follows:</p>
 
 <table class="tg">
