@@ -176,8 +176,7 @@ of equations is formed by subtracting the reference state from all the other sta
 of j-values one is looking for) and each such set is solved as simultaneous linear equations using the LAPACK library routine dgesv. The LAPACK routine 
 dgesv is implemented in a different subroutine called simul_solv which also performs a few basic checks for singularity. If the solution is found to be 
 singular, the value of all j-values for the given set is set to zero. If, however, the set is not found to be singular, a more thorough screening of the 
-set is performed using the LAPACK library routine dgesvx which is implemented in the subroutine simul_solv1. Additionally, if any of the j-value is found to 
-be larger than 50 cm<sup>-1</sup> for a given set of equations, details about the set and the corresponding J-values obtained are printed in the file bigg. </p>
+set is performed using the LAPACK library routine dgesvx which is implemented in the subroutine simul_solv1. Additionally, if any of the j-value is found to be larger than 50 cm<sup>-1</sup> for a given set of equations, details about the set and the corresponding J-values obtained are printed in the file bigg. In case of ej_calc_spin however, only those sets that are determined as non-singular by the array singul are solved</p>
 <br>
 
 
@@ -185,9 +184,7 @@ be larger than 50 cm<sup>-1</sup> for a given set of equations, details about th
 j-values one is looking for) spin states from n (or more accurately n-1) spin states. </p>
 <p><b>4.	simul_solv:</b> This subroutine is also a helper subroutine for the subroutine ‘solv’. It checks if there are any identical pair of equations which will 
 automatically make the whole set singular. If such pairs are not found, then a solution is calculated using the LAPACK library routine dgesv.</p>
-<p><b>5.	simul_solv1:</b> (for ej_calc_form only) This subroutine is also a helper subroutine for the subroutine ‘solv’. It calculates the solution for the same set of equations that were 
-considered solvable by simul_solv using the LAPACK library routine dgesvx which looks further for sets of equations close to singularity. The reason why this is used 
-only for the sets which are found to be solvable by dgesv because it is more computationally expensive (The speed gain in keeping simul_solv and simul_solv1 has not 
+<p><b>5.	simul_solv1:</b> (for ej_calc_form only) This subroutine is also a helper subroutine for the subroutine ‘solv’. It calculates the solution for the same set of equations that were considered solvable by simul_solv using the LAPACK library routine dgesvx which looks further for sets of equations close to singularity. The reason why this is used only for the sets which are found to be solvable by dgesv because it is more computationally expensive (The speed gain in keeping simul_solv and simul_solv1 has not 
 been determined and considering that this code can still solve ~1,000,000 sets of equations within minutes, it was not considered worth doing). </p>
 <p><b>6.	soln_chk:</b> (for ej_calc_form only) This subroutine makes sure that the code does not get stuck on any set of equations. </p>
 <p><b>7.	avrg_calcs:</b> This subroutine calculates the average of all the valid set of solutions. </p>
