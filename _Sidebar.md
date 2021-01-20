@@ -25,4 +25,4 @@
   <li><strong><A HREF="2h_developers">For Developers</A></strong>  </li>
   </ul>
 </li>
-<h3><strong><a href="refs.htm">References</a></strong><a href="refs"></a></h3>
+<h3><strong><a href="refs">References</a></strong><a href="refs"></a></h3>
