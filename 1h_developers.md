@@ -1,7 +1,7 @@
 <html><head></head><body>
 <h1>For Developers</h1>
 <h2>Workflow</h2>
-<p>Both ej_calc_form before ej_calc are quite similar in their workings. The code, in both cases is divided into 4 modules:</p>
+<p>The ej_calc code, is divided into 4 modules:</p>
 <p>1.	main.f90: controls the flow of the code.</p>
 <p>2.	init.f90: declares all the global variables, reads the input files and initializes the global variable using the information obtained from the input files.</p>
 <p>3.	modul_lib.f90: builds up the Hamiltonian based on the definition obtained from the input file. It further forms different combinations of the equations and solves them using LAPACK routines. The average of all the valid sets of j-values and the standard deviations for each J-value is also determined using this module.</p>
@@ -13,7 +13,7 @@ class="showTip Dirac">Dirac</a>], [<a href="refs#Vanvleck" class="showTip Vanvle
 
 
 <h2>ej_calc_form</h2>
-<p>A detailed breakdown of ej_calc_form is provided below.</p>
+<p>A detailed breakdown is provided below.</p>
 
 <h3>init.f90</h3>
 <p>This module defines all the global variables.</p>
