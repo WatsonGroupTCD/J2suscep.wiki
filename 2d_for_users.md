@@ -31,7 +31,20 @@ And so on
 g value
 &lt;g value&gt;
 Hamiltonian
-&lt;j1(paramagnetic centre A paramagnetic centre B + paramagnetic centre A paramagnetic centre C + ……) + j2(…….) + j3(……) + …….
+&lt;First interaction associated with the first j-value&gt;
+&lt;Second interaction associated with the first j-value&gt;
+&lt;Third interaction associated with the first j-value&gt;
+And so on
+****
+&lt;First interaction associated with the second j-value&gt;
+&lt;Second interaction associated with the second j-value&gt;
+&lt;Third interaction associated with the first j-value&gt;
+And so on
+****
+&lt;First interaction associated with the third j-value&gt;
+&lt;Second interaction associated with the third j-value&gt;
+&lt;Third interaction associated with the first j-value&gt;
+And so on
 Field Strength
 &lt;Field Strength (in Oersted)&gt;
 </pre>
