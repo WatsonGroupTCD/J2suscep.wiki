@@ -8,14 +8,39 @@ To install the code, specify the compiler, the relevant compiler specific option
 the path to BLAS and LAPACK libraries in the file 'makefile.include' present in the src 
 directory. The relevant options for the GNU and Intel FORTRAN compilers are provided in 
 the 'arch' subdirectory. </p>
-<p>Once the 'makefile.include' is prepared, type 'make'.This should compile the ej_calc 
+<p>For a fresh installation, use the following command:</p>
+<pre>
+make
+</pre>
+<p>This should compile the ej_calc 
 and suscep codes and place the generated executables (ej_calc_form, ej_calc_spin, suscep) 
 in the 'bin' directory outside the 'src' directory.</p>
-
+<p>For a clean installation, use the following commands:</p>
+<pre>
+make clean
+make
+</pre>
 <h2>Unit Tests</h2>
 <p>The 'test' directory contains tests to verify the proper compilation of the code.
-To run the tests, type 'make'. This will run some of the short tests. To run some of 
-the longer tests, type 'make large'. To run all tests, type 'make all.'</p>
+To run the basic tests, use the following command:</p>
+<pre>
+make
+</pre>
+<p>This will run the basic tests. Depending upon the machine and whether the compiler 
+specific optimisations have been included in the compilation of the code, the execution 
+of these tests may take 1-5 minutes. For most purposes, these tests are sufficient to 
+verify the validity of the code.</p>
+<p> To run the comprehensive tests, use the following command:</p>
+<pre>
+make large
+</pre>
+<p>This will run the longer tests.Depending upon the machine and whether the compiler 
+specific optimisations have been included in the compilation of the code, the execution 
+of these tests may take anytime between a few hours to a day. 
+<p>To run the short and comprehensive tests together, use the following command:</p>
+<pre>
+make all
+</pre>
 
 <p></p>
 
