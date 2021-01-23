@@ -40,8 +40,8 @@
     <td class="tg-0lax"> stores the different J-values in use. </td>
   </tr>
   <tr>
-    <td class="tg-0lax"> jmat </td>
-    <td class="tg-0lax"> stores information about which J-values are associated with different spin pairs. </td>
+    <td class="tg-0lax"> jmatx, jmaty </td>
+    <td class="tg-0lax"> store information about which J-values are associated with different spin pairs. </td>
   </tr>
   <tr>
     <td class="tg-0lax"> hamil </td>
