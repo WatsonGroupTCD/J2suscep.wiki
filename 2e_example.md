@@ -14,13 +14,12 @@ N (blue) and O (red). Hydrogen atoms have been removed for clarity.</i></b></p>
 <p>The input file using the Hamiltonian mentioned above can be prepared as described below. The following additional parameters are used to complete the file
  – J1: -84.07 cm-1, g-value: 2.02, field strength: 1000 oersted. </p>
  
- <h2>Rerun with S=1.5</h2>
  <pre>
 magnetic centres
 2
 spin
-2.0
-2.0
+1.5
+1.5
 No. of J values
 1
 J values
