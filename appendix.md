@@ -53,11 +53,13 @@ JAVYEK
 ....
 ....
 ....
+
 C O N H 0
 6-31g(d,p)
+_****_
 Mn 0
 SDDALL
-
+_****_
 
 Mn 0
 SDDALL
@@ -147,10 +149,10 @@ written in the log file and is not mandatory for the proper execution of this ca
 
 N C O H 0
 6-31g(d,p)
-****
+_****_
 Mn 0
 SDDALL
-****
+_****_
 
 Mn 0
 SDDALL
