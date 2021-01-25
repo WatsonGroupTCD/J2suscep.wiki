@@ -29,4 +29,5 @@ Welcome to the J2suscep wiki!
   </ul>
 </li>
 <h3><strong><a href="refs">References</a></strong><a href="refs"></a></h3>
+<li><A HREF="appendix"><strong>Appendix - Modelling Broken Symmetry States</strong></A>   </li>
 </body></html>
