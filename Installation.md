@@ -8,6 +8,7 @@ To install the code, specify the compiler, the relevant compiler specific option
 the path to BLAS and LAPACK libraries in the file 'makefile.include' present in the src 
 directory. The relevant options for the GNU and Intel FORTRAN compilers are provided in 
 the 'arch' subdirectory. </p>
+<p> <b>Note:</b> If you are using the GNU fortran compiler, then ensure that you have version 7.3.1 or newer.</p>
 <p>For a fresh installation, use the following command:</p>
 <pre>
 make
