@@ -27,7 +27,7 @@ In such instances, only the wavefunction is optimised to model the ferromagnetic
 
 <p>To explain the procedure, we take the example of a dimeric Mn complex shown in Figure 1 below
 <font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Libby" class="showTip Libby">Libby</a>]</font></p></p>
-<p align="center"><img src="img/mn2.jpg" alt="Mn6 structure"><br /><b><i>Structure of the {Mn<sup>IV</sup><sub>2</sub>} complex. Colour scheme: Mn (dark blue), C (black), 
+<p align="center"><img src="img/mn2.jpg" alt="Mn2 structure"><br /><b><i>Structure of the {Mn<sup>IV</sup><sub>2</sub>} complex. Colour scheme: Mn (dark blue), C (black), 
 N (blue) and O (red). Hydrogen atoms have been removed for clarity.</i></b></p> 
 <br>
 
