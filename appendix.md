@@ -144,6 +144,16 @@ written in the log file and is not mandatory for the proper execution of this ca
 %mem=50000MB
 %chk=antiferro.chk
 # stable=opt upbe1pbe/gen geom=allcheck pseudo=read guess=read
+
+N C O H 0
+6-31g(d,p)
+****
+Mn 0
+SDDALL
+****
+
+Mn 0
+SDDALL
 </pre>
 <br>
 
