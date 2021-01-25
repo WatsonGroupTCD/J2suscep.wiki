@@ -186,7 +186,7 @@ and the Hamiltonian for this complex can thus be written as follows:</p>
 &lt;s<sub>2</sub>.s<sub>5</sub>&gt; + &lt;s<sub>3</sub>.s<sub>6</sub>&gt;]</center>
 <br>
 
-The input files containing the Hamiltonian and the spin density data and the resultant output files for example 4 and 5 are provided in the package.
+The input files containing the Hamiltonian and the spin density data and the resultant output files for examples 4 and 5 are provided in the package.
 
 
 
