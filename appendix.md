@@ -41,7 +41,7 @@ ferromagnetic state looks like the following:</p>
 <pre>
 %nprocshared=16
 %mem=50000MB
-%chk=JAVYEK.chk
+%chk=ferromagnetic.chk
 # opt upbe1pbe/gen geom=connectivity pseudo=read
 
 JAVYEK
@@ -50,10 +50,17 @@ JAVYEK
  Mn(Fragment=2)     9.68850000    3.22950000    5.30440000
  Mn(Fragment=3)     9.68850000    3.22950000    2.55860000
  O(Fragment=1)      8.84500000    4.07300000    3.93150000
- O(Fragment=1)     10.37830000    1.96740000    6.60330000
-……
-……
-…… 
+....
+....
+....
+C O N H 0
+6-31g(d,p)
+Mn 0
+SDDALL
+
+
+Mn 0
+SDDALL
 </pre>
 <br>
 
