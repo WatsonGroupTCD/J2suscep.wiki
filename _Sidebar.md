@@ -1,5 +1,6 @@
 <h2>Table of Contents</h2>
 <li><A HREF="Installation"><strong>Installation Instructions</strong></A>   </li>
+<li><A HREF="contribution"><strong>Contributing</strong></A>   </li>
 <h3> EJ_Calc </h3>
 <ul>
   <li><A HREF="1a_introduction"><strong>Introduction</strong></A>   </li>
