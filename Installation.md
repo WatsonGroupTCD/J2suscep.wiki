@@ -29,7 +29,7 @@ make
 </pre>
 <p>This will run the basic tests. Depending upon the machine and whether the compiler 
 specific optimisations have been included in the compilation of the code, the execution 
-of these tests may take seconds to minutes. For most purposes, these tests are sufficient to 
+of these tests may take from seconds to minutes. For most purposes, these tests are sufficient to 
 verify the validity of the code.</p>
 <p> To run the comprehensive tests, use the following command:</p>
 <pre>
