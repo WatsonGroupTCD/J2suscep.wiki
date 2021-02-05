@@ -68,8 +68,8 @@ The spin interactions for different J-values are separated by '****'. The line '
 
 <pre> 
 &lt;S1&gt;  &lt;S2&gt;  &lt;S3&gt; ………. Energy of the system in spin state 1 (Hartrees)
-&lt;S1’&gt;  &lt;S2’&gt;  <&lt;3’&gt; ………. Energy of the system in spin state 2 (Hartrees)
-&lt;S1’’&gt; &lt;S2’’&gt; &lt;S3’’&gt; ………. Energy of the system in spin state 2 (Hartrees)
+&lt;S1’&gt;  &lt;S2’&gt;  &lt;S3’&gt; ………. Energy of the system in spin state 2 (Hartrees)
+&lt;S1’’&gt; &lt;S2’’&gt; &lt;S3’’&gt; ………. Energy of the system in spin state 3 (Hartrees)
 …..
 ….
 
