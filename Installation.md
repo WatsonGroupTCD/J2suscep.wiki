@@ -21,7 +21,7 @@ in the 'bin' directory outside the 'src' directory.</p>
 make clean
 make
 </pre>
-<h2>Unit Tests</h2>
+<h2>Test the code</h2>
 <p>The 'test' directory contains tests to verify the proper compilation of the code.
 To run the basic tests, use the following command:</p>
 <pre>
@@ -35,7 +35,7 @@ verify the validity of the code.</p>
 <pre>
 make large
 </pre>
-<p>This will run the longer tests.Depending upon the machine and whether the compiler 
+<p>This will run the longer tests. Depending upon the machine and whether the compiler 
 specific optimisations have been included in the compilation of the code, the execution 
 of these tests may take anytime between a few hours to a day. 
 <p>To run the short and comprehensive tests together, use the following command:</p>
