@@ -67,15 +67,15 @@ The spin interactions for different J-values are separated by '****'. The line '
 <p>The format of this file is as follows:</p>
 
 <pre> 
-&lt;S1&gt;  &lt;S2&gt;  &lt;S3&gt; ………. &lt;E1&gt;
-&lt;S1’&gt;  &lt;S2’&gt;  &lt;S3’&gt; ………. &lt;E2&gt;
-&lt;S1’’&gt; &lt;S2’’&gt; &lt;S3’’&gt; ………. &lt;E3&gt;
+&lt;S11&gt;  &lt;S12&gt;  &lt;S13&gt; ………. &lt;E1&gt;
+&lt;S21&gt;  &lt;S22&gt;  &lt;S23&gt; ………. &lt;E2&gt;
+&lt;S31&gt; &lt;S32&gt; &lt;S33&gt; ………. &lt;E3&gt;
 …..
 ….
 
 </pre>
 
-<p>Here &lt;Si&gt;  &lt;Si'&gt;  &lt;Si''&gt; denote the spin operator value for the i<sup>th</sup> paramagnetic centre in the given electronic state and &lt;Ei&gt; represents the energy of the i<sup>th</sup> state in <b>Hartrees</b>.</p>
+<p>Here &lt;Sij&gt; denotes the spin operator value for the j<sup>th</sup> paramagnetic centre in the i<sup>th</sup> electronic state and &lt;Ei&gt; represents the energy of the i<sup>th</sup> state in <b>Hartrees</b>.</p>
 
 
 <p></p>
