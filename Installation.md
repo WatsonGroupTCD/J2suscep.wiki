@@ -42,6 +42,12 @@ of these tests may take anytime between a few hours to a day.
 <pre>
 make all
 </pre>
+<p>One can also test each executable individually by using one of the following commands depending upon which code needs to be tested:</p>
+<pre>
+make test_ej_calc_form
+make test_ej_calc_spin
+make test_suscep
+</pre>
 
 <p></p>
 
