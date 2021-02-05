@@ -21,7 +21,7 @@ in the 'bin' directory outside the 'src' directory.</p>
 make clean
 make
 </pre>
-<h2>Test the code</h2>
+<h2>Testing the code</h2>
 <p>The 'test' directory contains tests to verify the proper compilation of the code.
 To run the basic tests, use the following command:</p>
 <pre>
