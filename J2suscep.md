@@ -1,4 +1,4 @@
-<html><head><title>J2suscep</title></head><body>
+<html><head></head><body>
 
 
 <h1>J2suscep</h1>
