@@ -4,7 +4,7 @@
 <h1>Contributing</h1>
 <h2>Bugs reports and feature requests</h2>
 
-<p>There are probably still some bugs. If you think you've found one, please report it on the 
+<p>If you think you've found a bug, please report it on the 
 <a href="https://github.com/WatsonGroupTCD/J2suscep/issues">Issue Tracker</a>.
 You can also propose ideas for new features or ask questions about the design of J2suscep here.
 Poor documentation can also be considered a bug, but please be as specific as possible when asking for improvements.</p>
