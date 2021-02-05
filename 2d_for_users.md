@@ -3,14 +3,14 @@
 
 
 
-<p>The execution of the code (for an input file called "file".inp) is done as follows:</p>
-<pre>./suscep “file”</pre>
+<p>The execution of the code (for an input file called file.inp) is done as follows:</p>
+<pre>./suscep file</pre>
 
 <p>The details of the format for the input file are given below:</p>
 
 
 <br>
-<h2>Format of "Input File"</h2>
+<h2>Format of Input File</h2>
 <p>The format of this file is as follows:</p>
 
 <pre>
