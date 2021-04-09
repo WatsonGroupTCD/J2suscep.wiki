@@ -24,7 +24,7 @@
 <pre>j2suscep -f file 1 file 2</pre>
 <p>The code ej_calc_form can be executed as follows:</p>
 <pre>j2suscep -s file 1 file 2</pre>
-<p>One can the -s tag directly as well as that will lead to execution of both ej_calc_form and ej_calc_spin</p>
+<p>One can the -s tag directly as well as and it will lead to execution of both ej_calc_form and ej_calc_spin</p>
 
 <p>The details of the format for file 1 and file 2 and an example of each are provided in the following discussion.</p>
 <p></p>
@@ -37,7 +37,7 @@
 <pre>
 magnetic centres
 &lt;number of paramagnetic centres&gt;
-J values
+No. of J values
 &lt;number of j-value>
 Hamiltonian
 &lt;First interaction associated with the first j-value&gt;
@@ -63,7 +63,7 @@ Hamiltonian Ends
 Then the number of J-values are specified. After that the Hamiltonian is specified.</p>
 <p>The spin interactions under a single J-value are specified in a single block. 
 The spin interactions for different J-values are separated by '****'. The line 'Hamiltonian Ends' is needed in the end and is not preceded by '****'.</p>
-<p><b>Note:</b> The terms ‘magnetic centres’, ‘J-values’, ‘Hamiltonian’ and ‘Hamiltonian Ends’ are case-sensitive.</p>
+<p><b>Note:</b> The terms ‘magnetic centres’, ‘No. of J values’, ‘Hamiltonian’ and ‘Hamiltonian Ends’ are case-sensitive.</p>
 
 
 <br>
