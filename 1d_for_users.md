@@ -6,22 +6,26 @@
 <p>The execution of the code needs to be done in two steps.</p>
 <br>
 <p>(i)	The first step is to execute ej_calc_form. If the input files are file1 and file2, then the following command can be used: </p>
-<pre>./ej_calc_form file 1 file 2</pre>
+<pre>ej_calc_form file 1 file 2</pre>
 <p>It is necessary to run ej_calc_form to produce the singul file which is required to calculate the coupling constant using ej_calc.</p>
 
 
 <br>
 <p>(ii)	This is followed by the execution of ej_calc_spin as:</p>
-<pre>./ej_calc_spin file 1 file 2</pre>
+<pre>ej_calc_spin file 1 file 2</pre>
 <br>
 
 
 <p>file 1 is the file containing the definition of the Hamiltonian.</p>
 <p>file 2 is the file containing the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
 <p>The details about the coupling constants are printed in the files file 1_form.out and file 1.out for ej_calc_form and ej_calc_spin respectively.</p>
-<p>For ease, a bash script (ej_calc) has also been provided in the bin directory that can be used to execute both codes together. The execution is carried out in a manner similar to that used for each ej_calc_form and ej_calc_spin:
+<p>For ease, a bash script (ej_calc) has also been provided in the bin directory that can be used to execute both codes together. The code ej_calc_form can be executed as follows:
 </p>
-<pre>./ej_calc file 1 file 2</pre>
+<pre>j2suscep -f file 1 file 2</pre>
+<p>The code ej_calc_form can be executed as follows:</p>
+<pre>j2suscep -s file 1 file 2</pre>
+<p>One can the -s tag directly as well as that will lead to execution of both ej_calc_form and ej_calc_spin</p>
+
 <p>The details of the format for file 1 and file 2 and an example of each are provided in the following discussion.</p>
 <p></p>
 
