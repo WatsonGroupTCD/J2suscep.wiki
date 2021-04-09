@@ -36,9 +36,9 @@ source ~/.bashrc
 source ~/.bash_profile
 </pre>
 
-<p>To make sure that the path has been added to the PATH variable, use the env command and check if the correct path has been added to the PATH variable.</p>
+<p>To make sure that the path has been added to the PATH variable, use the following command and check if the correct path has been added to the PATH variable.</p>
 <pre>
-source ~/.bash_profile
+echo $PATH
 </pre>
 
 
