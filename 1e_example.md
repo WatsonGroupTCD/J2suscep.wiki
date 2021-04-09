@@ -15,7 +15,7 @@ N (blue) and O (red). Hydrogen atoms have been removed for clarity.</i></b></p>
 <pre>
 magnetic centres
 2
-J values
+No. of J values
 1
 Hamiltonian
 1 2
@@ -55,7 +55,7 @@ be written as follows:</p>
 <pre>
 magnetic centres
 3
-J values
+No. of J values
 1
 Hamiltonian
 1 2
@@ -110,7 +110,7 @@ This decreases the overall symmetry of the complex. Therefore, the Hamiltonian f
 <pre>
 magnetic centres
 6
-J values
+No. of J values
 10
 Hamiltonian
 1 2
