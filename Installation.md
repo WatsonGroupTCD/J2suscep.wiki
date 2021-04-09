@@ -21,6 +21,27 @@ in the 'bin' directory outside the 'src' directory.</p>
 make clean
 make
 </pre>
+
+<p> Once the installation is complete, add the full path to the bin directory present in the J2suscep repository in the PATH environment variable. This can be achieved by adding the path to the ~/.bashrc or ~/.bash_profile (more generally ~/.<shell>rc or ~/.<shell>_profile) file: </p>
+<pre>
+export PATH="$PATH:/path_to_J2suscep_directory/bin"
+</pre>
+
+<p>To load this change, use the 'source' command: </p>
+<pre>
+source ~/.bashrc
+</pre>
+<p>or</p>
+<pre>
+source ~/.bash_profile
+</pre>
+
+<p>To make sure that the path has been added to the PATH variable, use the env command and check if the correct path has been added to the PATH variable.</p>
+<pre>
+source ~/.bash_profile
+</pre>
+
+
 <h2>Testing the code</h2>
 <p>The 'test' directory contains tests to verify the proper compilation of the code.
 To run the basic tests, use the following command:</p>
