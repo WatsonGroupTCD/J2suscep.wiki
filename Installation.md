@@ -22,7 +22,7 @@ make clean
 make
 </pre>
 
-<p> Once the installation is complete, add the full path to the bin directory present in the J2suscep repository in the PATH environment variable. This can be achieved by adding the path to the ~/.bashrc or ~/.bash_profile (more generally ~/.&lt;shell&gt;rc or ~/.&lt;shell&gt;_profile) file: </p>
+<p> Once the installation is complete, add the full path to the bin directory to the PATH environment variable. This can be achieved by adding the path to the ~/.bashrc or ~/.bash_profile (more generally ~/.&lt;shell&gt;rc or ~/.&lt;shell&gt;_profile) file: </p>
 <pre>
 export PATH="$PATH:/path_to_J2suscep_directory/bin"
 </pre>
