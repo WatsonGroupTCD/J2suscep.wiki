@@ -27,7 +27,7 @@ make
 export PATH="$PATH:/path_to_J2suscep_directory/bin"
 </pre>
 
-<p>To load this change, use the 'source' command: </p>
+<p>To load this change, either restart the terminal or use the 'source' command: </p>
 <pre>
 source ~/.bashrc
 </pre>
