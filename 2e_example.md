@@ -3,7 +3,7 @@
 
 <h2>Example 1</h2>
 <p>To understand the construction of the input files, let us take the example of a dimeric Mn complex shown in Figure 1 below.
-Here the Mn centres are in +IV oxidation state (d3 spin configuration).
+Here the Mn centres are in +IV oxidation state (d<sup>3</sup> spin configuration).
 <font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Libby" class="showTip Libby">Libby</a>]</font></p>
 
 <p align="center"><img src="img/mn2.jpg" alt="Mn2 structure"><br /><b><i>Structure of the {Mn<sup>IV</sup><sub>2</sub>} complex. Colour scheme: Mn (dark blue), C (black), 
@@ -30,6 +30,11 @@ Hamiltonian
 1 2
 Field Strength
 1000.0
+Temperature range
+2
+300
+Step size
+1
  </pre>
 <br>
 
@@ -38,7 +43,8 @@ the spin on each centre. In this example, each centre has 3 unpaired electrons (
 specify this value up to the first decimal place even if the spin value is a whole number. After specifying the spin on each centre, 
 the details about the Hamiltonian are provided. In this example, 1 J-value is required and the magnitude of the J-value (-84.07 cm<sup>-1</sup>) 
 is described following the number of J-values. This is followed by the specification of the g-value 
-and the Hamiltonian which is then followed by the magnitude of the field strength in Oersted units (1000.0 in this case).</p>
+and the Hamiltonian which is then followed by the magnitude of the field strength in Oersted units (1000.0 in this case). The susceptibility will
+be determined in the temperature range of 2-300 K with 1 K increments.</p>
 <p>This example input file and the resultant output file have also been provided as separate files in the package. </p>
 
 
@@ -75,6 +81,11 @@ Hamiltonian
 2 3
 Field Strength
 1000.0
+Temperature range
+2
+300
+Step size
+1
 </pre>
 
 <p>Here the number 3 in the second line specifies that there are 3 magnetic centres. This is followed by the specification of 
@@ -82,7 +93,8 @@ the spin on each centre. In this example, each centre has 4 unpaired electrons (
 specify this value up to the first decimal place even if the spin value is a whole number. After specifying the spin on each centre, 
 the details about the Hamiltonian are provided. In this example, 1 J-value is required and the magnitude of the J-value (-9.02 cm<sup>-1</sup>) 
 is described following the number of J-values. This is followed by the specification of the g-value 
-and the Hamiltonian which is then followed by the magnitude of the field strength in Oersted units (1000.0 in this case).</p>
+and the Hamiltonian which is then followed by the magnitude of the field strength in Oersted units (1000.0 in this case). The susceptibility will
+be determined in the temperature range of 2-300 K with 1 K increments.</p>
 <p>This example input file and the resultant output file have also been provided as separate files in the package. </p>
 
 
