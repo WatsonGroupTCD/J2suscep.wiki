@@ -48,6 +48,11 @@ And so on
 And so on
 Field Strength
 &lt;Field Strength (in Oersted)&gt;
+Temperature range
+&lt;Minimum temperature (in K)&gt;
+&lt;Maximum temperature (in K)&gt;
+Step size
+&lt;Interval for temperature increments&gt;
 </pre>
 
 
@@ -57,7 +62,7 @@ containing ‘No. of J values’ is followed by the strength of each J-value (in
 by the definition of the g value which is then followed by the definition of the Hamiltonian. The final term is the strength of 
 the applied field (in Oersted).</p>
 
-<p><b>Note:</b> The terms ‘magnetic centres’, ‘spin’, ‘No. of J values’, ‘J-values’, ‘g value’, ‘Hamiltonian’ and ‘Field Strength’ are case-sensitive.</p>
+<p><b>Note:</b> The terms ‘magnetic centres’, ‘spin’, ‘No. of J values’, ‘J-values’, ‘g value’, ‘Hamiltonian’, ‘Field Strength’, 'Temperature range' and 'Step size' are case-sensitive.</p>
 
 
 <p></p>
