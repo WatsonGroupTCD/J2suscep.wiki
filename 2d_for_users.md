@@ -3,9 +3,10 @@
 
 
 
-<p>The execution of the code (for an input file called file) is done as follows:</p>
-<pre>./suscep file</pre>
-
+<p>The execution of the code (for an input file called file) is done in either of the following way:</p>
+<pre>suscep file</pre>
+<p> or </p>
+<pre>j2suscep -S file</pre>
 <p>The details of the format for the input file are given below:</p>
 
 
