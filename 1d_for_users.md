@@ -1,6 +1,6 @@
 <html><head></head><body>
 <h1>For Users</h1>
-
+<h2>Code execution </h2>
 <p>A bash script (j2suscep) has also provided in the bin directory that can be used to execute the codes. If the input files are file1 and file2, then the code ej_calc_form can be executed as follows:
 </p>
 <pre>j2suscep -f file 1 file 2</pre>
@@ -12,6 +12,7 @@
 <p>file 2 is the file containing the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
 <p>The details about the coupling constants are printed in the files file 1_form.out and file 1_spin.out for formal spins and spin densities respectively.</p>
 
+<h3>Alternative code execution</h3>
 <p>Alternatively, one can directly make use of the executables. In this case, the execution needs to be done in two steps.</p>
 <br>
 <p>(i)	The first step is to execute ej_calc_form: </p>
