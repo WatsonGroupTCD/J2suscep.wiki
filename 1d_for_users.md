@@ -6,7 +6,7 @@
 <pre>j2suscep -f file 1 file 2</pre>
 <p>The code ej_calc_spin can be executed as follows:</p>
 <pre>j2suscep -s file 1 file 2</pre>
-<p>The use of the '-s' tag leads to the execution of either ej_calc_spin (if a 'singul' file exists in the working directory), or both ej_calc_form and ej_calc_spin (if a 'singul' file does not exist in the working directory). Therefore, if one is interested in J-values based on spin densities instead of formal spins, the '-s' tag will suffice.</p>
+<p>The use of the '-s' tag leads to the execution of either ej_calc_spin (if a 'singul' file exists in the working directory), or both ej_calc_form and ej_calc_spin (if a 'singul' file does not exist in the working directory). Therefore, if one is interested in J-values based on spin densities instead of formal spins, the '-s' tag will suffice and there is no need to use the '-f' tag.</p>
 
 <p>file 1 is the file containing the definition of the Hamiltonian.</p>
 <p>file 2 is the file containing the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
