@@ -49,8 +49,8 @@ And so on
 Field Strength
 &lt;Field Strength (in Oersted)&gt;
 Temperature range
-&lt;Minimum temperature (in K)&gt;
-&lt;Maximum temperature (in K)&gt;
+&lt;Minimum temperature (in Kelvin)&gt;
+&lt;Maximum temperature (in Kelvin)&gt;
 Step size
 &lt;Interval for temperature increments&gt;
 </pre>
