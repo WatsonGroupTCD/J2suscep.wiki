@@ -12,7 +12,7 @@ N (blue) and O (red). Hydrogen atoms have been removed for clarity.</i></b></p>
 <center> <font face="Courier New, Courier, monospace" size="-2">&nbsp;&nbsp;&nbsp;&nbsp;</font>H&#770 = -2J&lt;s<sub>1</sub>.s<sub>2</sub>&gt; </center>
 
 <p>The input file using the Hamiltonian mentioned above can be prepared as described below. The following additional parameters are used to complete the file
- – J1: -84.07 cm-1, g-value: 2.02, field strength: 1000 oersted. </p>
+ – J1: -84.07 cm-1, g-value: 2.02, field strength: 1000 oersted, temperature range: 2-300K, temperature step: 1K. </p>
  
  <pre>
 magnetic centres
@@ -60,7 +60,7 @@ for this system can be written as follows:</p>
 <center> <font face="Courier New, Courier, monospace" size="-2">&nbsp;&nbsp;&nbsp;&nbsp;</font>H&#770 = -2J[&lt;s<sub>1</sub>.s<sub>2</sub>&gt; + 
 &lt;s<sub>1</sub>.s<sub>3</sub>&gt; + &lt;s<sub>2</sub>.s<sub>3</sub>&gt;] </center>
 <p>The input file using the Hamiltonian mentioned above can be prepared as described below. The following additional parameters are used to complete the file
- – J1: -9.02 cm-1, g-value: 1.996, field strength: 1000 oersted. </p>
+ – J1: -9.02 cm-1, g-value: 1.996, field strength: 1000 oersted, temperature range: 2-300K, temperature step: 1K. </p>
 
 <pre>
 magnetic centres
@@ -111,7 +111,7 @@ N (blue) and O (red). Hydrogen atoms have been removed for clarity.</i></b></p>
 Each Mn centre in this complex has 1 trans- and 4 cis- neighbours and one requires 2 J-values to account for these cis- and trans- interactions between Mn centres.
 <font face="Arial, Helvetica, sans-serif" size="-2">[<a href="refs.htm#Tandon" class="showTip Tandon">Tandon</a>]</font>   </p>
 
-<p>In example 3, four of the Mn centres, Mn1, Mn2, Mn4 and Mn5, are in +IV oxidation state (d3 spin configuration) while the others are in +III oxidation state. 
+<p>In example 3, four of the Mn centres, Mn1, Mn2, Mn4 and Mn5, are in +IV oxidation state (d<sup>3</sup> spin configuration) while the others are in +III oxidation state. 
 This decreases the overall symmetry of the complex. Therefore, the Hamiltonian for this complex can be written as follows:</p>
 <center> <font face="Courier New, Courier, monospace" size="-2">&nbsp;&nbsp;&nbsp;&nbsp;</font>H&#770 = -2J<sub>1</sub>[&lt;s<sub>1</sub>.s<sub>2</sub>&gt;]
 -2J<sub>2</sub>[&lt;s<sub>1</sub>.s<sub>6</sub>&gt;] -2J<sub>3</sub> [&lt;s<sub>2</sub>.s<sub>6</sub>&gt;]	
