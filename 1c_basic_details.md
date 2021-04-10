@@ -12,7 +12,7 @@ of the system in the given spin state.</p>
 for the same purpose. This has been done because the value of spin operators are generally not whole numbers and it is difficult to identify singular 
 sets of equations without the use of whole numbers. Since the actual values of spin operators are generally not far off from the nearest whole number, 
 it is highly unlikely that the use of spin operators will remove the singularity. ej_calc_form produces 4 output files – a .out file containing 
-the coupling constants and 3 other files – bigg, nrg_frm_jval_formal and singul. ej_calc_spin produces 2 output files - a .out file containing the coupling constants and nrg_frm_jval. The details about the coupling constants is printed in the .out file. 
+the coupling constants and 3 other files – bigg, nrg_frm_jval_formal and singul. ej_calc_spin produces 2 output files - a .out file containing the coupling constants and nrg_frm_jval_spin. The details about the coupling constants is printed in the .out file. 
 Information contained in the other files is described in the following discussion.</p>
 
 
@@ -33,7 +33,7 @@ class="showTip Dirac">Dirac</a>], [<a href="refs#Vanvleck" class="showTip Vanvle
 The spin operators for all the states are defined by taking the average of the value of spin operator for each paramagnetic centre that was provided as input. 
 Since the variation of the value of spin operators in different spin states is small, the energy obtained this way serves as a reasonable approximation to the 
 actual energy of these states. The true energies of all spin states can, of course, be obtained by diagonalising the full Hamiltonian. Since this diagonalisation 
-becomes computationally quite expensive for large systems, the method employed in this code provides an inexpensive way to obtain a good approximation of the 
+becomes computationally quite expensive for large systems, the method employed in this code provides an inexpensive way to obtain a decent approximation of the 
 energy of these states.</p>
 
 
