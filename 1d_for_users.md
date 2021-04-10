@@ -10,7 +10,7 @@
 
 <p>file 1 is the file containing the definition of the Hamiltonian.</p>
 <p>file 2 is the file containing the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
-<p>The details about the coupling constants are printed in the files file 1_form.out and file 1.out for ej_calc_form and ej_calc_spin respectively.</p>
+<p>The details about the coupling constants are printed in the files file 1_form.out and file 1_spin.out for formal spins and spin densities respectively.</p>
 
 <p>Alternatively, one can directly make use of the executables. In this case, the execution needs to be done in two steps.</p>
 <br>
