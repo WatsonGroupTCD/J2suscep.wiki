@@ -1,7 +1,7 @@
 <html><head></head><body>
 <h1>For Users</h1>
 
-
+<h2>Code execution</h2>
 
 <p>The execution of the code (for an input file named file) is done in either of the following way:</p>
 <pre>j2suscep -S file</pre>
