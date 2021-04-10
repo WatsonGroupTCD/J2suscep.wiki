@@ -12,7 +12,7 @@ N (blue) and O (red). Hydrogen atoms have been removed for clarity.</i></b></p>
 <center> <font face="Courier New, Courier, monospace" size="-2">&nbsp;&nbsp;&nbsp;&nbsp;</font>H&#770 = -2J&lt;s<sub>1</sub>.s<sub>2</sub>&gt; </center>
 
 <p>The input file using the Hamiltonian mentioned above can be prepared as described below. The following additional parameters are used to complete the file
- – J1: -84.07 cm<sup>-1</sup>, g-value: 2.02, field strength: 1000 oersted, temperature range: 2-300K, temperature step: 1K. </p>
+ – J1: -84.07 cm<sup>-1</sup>, g-value: 2.02, field strength: 1000 oersted, temperature range: 2-300 K, temperature step: 1 K. </p>
  
  <pre>
 magnetic centres
@@ -60,7 +60,7 @@ for this system can be written as follows:</p>
 <center> <font face="Courier New, Courier, monospace" size="-2">&nbsp;&nbsp;&nbsp;&nbsp;</font>H&#770 = -2J[&lt;s<sub>1</sub>.s<sub>2</sub>&gt; + 
 &lt;s<sub>1</sub>.s<sub>3</sub>&gt; + &lt;s<sub>2</sub>.s<sub>3</sub>&gt;] </center>
 <p>The input file using the Hamiltonian mentioned above can be prepared as described below. The following additional parameters are used to complete the file
- – J1: -9.02 cm<sup>-1</sup>, g-value: 1.996, field strength: 1000 oersted, temperature range: 2-300K, temperature step: 1K. </p>
+ – J1: -9.02 cm<sup>-1</sup>, g-value: 1.996, field strength: 1000 oersted, temperature range: 2-300 K, temperature step: 1 K. </p>
 
 <pre>
 magnetic centres
