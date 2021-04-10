@@ -3,7 +3,7 @@
 
 
 
-<p>The execution of the code (for an input file called file) is done in either of the following way:</p>
+<p>The execution of the code (for an input file named file) is done in either of the following way:</p>
 <pre>j2suscep -S file</pre>
 <p> or </p>
 <pre>suscep file</pre>
