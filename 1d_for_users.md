@@ -13,9 +13,9 @@
 <pre>ej_calc_spin file1 file2</pre>
 <br>
 
-<p>file 1 is the file containing the definition of the Hamiltonian.</p>
-<p>file 2 is the file containing the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
-<p>The details about the coupling constants are printed in the files file 1_form.out and file 1_spin.out for formal spins and spin densities respectively.</p>
+<p>file1 is the file containing the definition of the Hamiltonian.</p>
+<p>file2 is the file containing the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
+<p>The details about the coupling constants are printed in the files file1_form.out and file1_spin.out for formal spins and spin densities respectively.</p>
 
 
 <h3>Alternative code execution</h3>
@@ -30,12 +30,12 @@
 
 
 
-<p>The details of the format for file 1 and file 2 and an example of each are provided in the following discussion.</p>
+<p>The details of the format for file1 and file2 and an example of each are provided in the following discussion.</p>
 <p></p>
 
 
 <br>
-<h2>Format of File 1 </h2>
+<h2>Format of File1 </h2>
 <p>The format of this file is as follows:</p>
 
 <pre>
@@ -71,7 +71,7 @@ The spin interactions for different J-values are separated by '****'. The line '
 
 
 <br>
-<h2>Format of File 2</h2>
+<h2>Format of File2</h2>
 <p>The format of this file is as follows:</p>
 
 <pre> 
