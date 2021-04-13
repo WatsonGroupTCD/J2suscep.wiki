@@ -1,29 +1,30 @@
 <html><head></head><body>
 <h1>For Users</h1>
 <h2>Code execution </h2>
-<p>A bash script (j2suscep) has also provided in the bin directory that can be used to execute the codes. If the input files are file1 and file2, then the code ej_calc_form can be executed as follows:
-</p>
-<pre>j2suscep -f file 1 file 2</pre>
-<p>The code ej_calc_spin can be executed as follows:</p>
-<pre>j2suscep -s file 1 file 2</pre>
-<p>The use of the '-s' tag leads to the execution of either ej_calc_spin (if a 'singul' file exists in the working directory), or both ej_calc_form and ej_calc_spin (if a 'singul' file does not exist in the working directory). Therefore, if one is only interested in J-values based on spin densities, the '-s' tag will suffice and there is no need to use the '-f' tag.</p>
+
+<p>The execution needs to be done in two steps.</p>
+<br>
+<p>(i)	The first step is to execute ej_calc_form. If the input files are file1 and file2, then the following command can be used:: </p>
+<pre>ej_calc_form file1 file2</pre>
+<p>It is necessary to run ej_calc_form to produce the singul file which is required to calculate the coupling constant using ej_calc_spin.</p>
+
+<br>
+<p>(ii)	This is followed by the execution of ej_calc_spin as:</p>
+<pre>ej_calc_spin file1 file2</pre>
+<br>
 
 <p>file 1 is the file containing the definition of the Hamiltonian.</p>
 <p>file 2 is the file containing the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
 <p>The details about the coupling constants are printed in the files file 1_form.out and file 1_spin.out for formal spins and spin densities respectively.</p>
 
+
 <h3>Alternative code execution</h3>
-<p>Alternatively, one can directly make use of the executables. In this case, the execution needs to be done in two steps.</p>
-<br>
-<p>(i)	The first step is to execute ej_calc_form: </p>
-<pre>ej_calc_form file 1 file 2</pre>
-<p>It is necessary to run ej_calc_form to produce the singul file which is required to calculate the coupling constant using ej_calc_spin.</p>
-
-
-<br>
-<p>(ii)	This is followed by the execution of ej_calc_spin as:</p>
-<pre>ej_calc_spin file 1 file 2</pre>
-<br>
+<p>For ease, a bash script (j2suscep) has also provided in the bin directory that can be used to execute the codes. If the input files are file1 and file2, then the code ej_calc_form can be executed as follows:
+</p>
+<pre>j2suscep -f file1 file2</pre>
+<p>The code ej_calc_spin can be executed as follows:</p>
+<pre>j2suscep -s file1 file2</pre>
+<p>The use of the '-s' tag leads to the execution of either ej_calc_spin (if a 'singul' file exists in the working directory), or both ej_calc_form and ej_calc_spin (if a 'singul' file does not exist in the working directory). Therefore, if one is only interested in J-values based on spin densities, the '-s' tag will suffice and there is no need to use the '-f' tag.</p>
 
 
 
