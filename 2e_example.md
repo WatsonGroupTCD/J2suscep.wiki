@@ -25,6 +25,9 @@ Hamiltonian Ends
  </pre>
 <br>
 
+<p>Here the number 2 in the second line specifies that there are 2 magnetic centres. This is followed by the number of J-values and  
+the details about the Hamiltonian. 
+
 <h3> File2 (additional parameters)</h3>
 <pre>
 spin
@@ -44,12 +47,12 @@ Step size
 </pre>
 <br>
 
-<p>Here the number 2 in the second line specifies that there are 2 magnetic centres. This is followed by the specification of 
+<p>This file starts with the specification of 
 the spin on each centre. In this example, each centre has 3 unpaired electrons (Mn(IV) centres) and hence a spin value of 1.5. It is necessary to 
 specify this value up to the first decimal place even if the spin value is a whole number. After specifying the spin on each centre, 
-the details about the Hamiltonian are provided. In this example, 1 J-value is required and the magnitude of the J-value (-84.07 cm<sup>-1</sup>) 
+the details about the J-values are provided. In this example, 1 J-value is required and the magnitude of the J-value (-84.07 cm<sup>-1</sup>) 
 is described following the number of J-values. This is followed by the specification of the g-value 
-and the Hamiltonian which is then followed by the magnitude of the field strength in Oersted units (1000.0 in this case). The susceptibility will
+which is then followed by the magnitude of the field strength in Oersted units (1000.0 in this case). The susceptibility will
 be determined in the temperature range of 2-300 K with 1 K increments.</p>
 <p>This example input file and the resultant output file have also been provided as separate files in the package. </p>
 
@@ -65,7 +68,7 @@ Mn (dark blue), C (black), N (blue) and O (red). Hydrogen atoms have been remove
 for this system can be written as follows:</p>
 <center> <font face="Courier New, Courier, monospace" size="-2">&nbsp;&nbsp;&nbsp;&nbsp;</font>H&#770 = -2J[&lt;s<sub>1</sub>.s<sub>2</sub>&gt; + 
 &lt;s<sub>1</sub>.s<sub>3</sub>&gt; + &lt;s<sub>2</sub>.s<sub>3</sub>&gt;] </center>
-<p>The input file using the Hamiltonian mentioned above can be prepared as described below. The following additional parameters are used to complete the file
+<p>The input files using the Hamiltonian mentioned above can be prepared as described below. The following additional parameters are used to complete the file
  – J1: -9.02 cm<sup>-1</sup>, g-value: 1.996, field strength: 1000 oersted, temperature range: 2-300 K, temperature step: 1 K. </p>
 
 <h3> File1</h3>
@@ -81,6 +84,10 @@ Hamiltonian
 Hamiltonian Ends
 </pre>
 <br>
+
+
+<p>Here the number 3 in the second line specifies that there are 3 magnetic centres. This is again followed by the number of J-values (1) and  
+the details about the Hamiltonian. 
 
 
 <h3> File2 (additional parameters)</h3>
@@ -103,12 +110,12 @@ Step size
 </pre>
 <br>
 
-<p>Here the number 3 in the second line specifies that there are 3 magnetic centres. This is followed by the specification of 
+<p>This file starts with the specification of 
 the spin on each centre. In this example, each centre has 4 unpaired electrons (Mn(III) centres) and hence a spin value of 2. It is necessary to 
 specify this value up to the first decimal place even if the spin value is a whole number. After specifying the spin on each centre, 
-the details about the Hamiltonian are provided. In this example, 1 J-value is required and the magnitude of the J-value (-9.02 cm<sup>-1</sup>) 
+the details about the J-values are provided. In this example, 1 J-value is required and the magnitude of the J-value (-9.02 cm<sup>-1</sup>) 
 is described following the number of J-values. This is followed by the specification of the g-value 
-and the Hamiltonian which is then followed by the magnitude of the field strength in Oersted units (1000.0 in this case). The susceptibility will
+which is then followed by the magnitude of the field strength in Oersted units (1000.0 in this case). The susceptibility will
 be determined in the temperature range of 2-300 K with 1 K increments.</p>
 <p>This example input file and the resultant output file have also been provided as separate files in the package. </p>
 
