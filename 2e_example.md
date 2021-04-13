@@ -11,23 +11,29 @@ N (blue) and O (red). Hydrogen atoms have been removed for clarity.</i></b></p>
 <p>The Mn centres in this complex interact with each other via the oxo groups and the Hamiltonian for this complex can be written as follows:</p>
 <center> <font face="Courier New, Courier, monospace" size="-2">&nbsp;&nbsp;&nbsp;&nbsp;</font>H&#770 = -2J&lt;s<sub>1</sub>.s<sub>2</sub>&gt; </center>
 
-<p>The input file using the Hamiltonian mentioned above can be prepared as described below. The following additional parameters are used to complete the file
+<p>The input files using the Hamiltonian mentioned above can be prepared as described below. The following additional parameters are used to complete the file
  – J1: -84.07 cm<sup>-1</sup>, g-value: 2.02, field strength: 1000 oersted, temperature range: 2-300 K, temperature step: 1 K. </p>
- 
+ <h3> File1</h3>
  <pre>
 magnetic centres
 2
+No. of J values
+1
+Hamiltonian
+1 2
+Hamiltonian Ends
+ </pre>
+<br>
+
+<h3> File2 (additional parameters)</h3>
+<pre>
 spin
 1.5
 1.5
-No. of J values
-1
 J values
 -84.07
 g value
 2.02
-Hamiltonian
-1 2
 Field Strength
 1000.0
 Temperature range
@@ -35,7 +41,7 @@ Temperature range
 300
 Step size
 1
- </pre>
+</pre>
 <br>
 
 <p>Here the number 2 in the second line specifies that there are 2 magnetic centres. This is followed by the specification of 
@@ -62,23 +68,31 @@ for this system can be written as follows:</p>
 <p>The input file using the Hamiltonian mentioned above can be prepared as described below. The following additional parameters are used to complete the file
  – J1: -9.02 cm<sup>-1</sup>, g-value: 1.996, field strength: 1000 oersted, temperature range: 2-300 K, temperature step: 1 K. </p>
 
+<h3> File1</h3>
 <pre>
 magnetic centres
 3
-spin
-2.0
-2.0
-2.0
 No. of J values
 1
-J values
--9.02
-g value
-1.996
 Hamiltonian
 1 2
 1 3
 2 3
+Hamiltonian Ends
+</pre>
+<br>
+
+
+<h3> File2 (additional parameters)</h3>
+<pre>
+spin
+2.0
+2.0
+2.0
+J values
+-9.02
+g value
+1.996
 Field Strength
 1000.0
 Temperature range
@@ -87,6 +101,7 @@ Temperature range
 Step size
 1
 </pre>
+<br>
 
 <p>Here the number 3 in the second line specifies that there are 3 magnetic centres. This is followed by the specification of 
 the spin on each centre. In this example, each centre has 4 unpaired electrons (Mn(III) centres) and hence a spin value of 2. It is necessary to 
