@@ -85,8 +85,9 @@ The spin interactions for different J-values are separated by '****'. The line '
 <p>Here &lt;S<sub>ij</sub>&gt; denotes the spin operator value for the j<sup>th</sup> paramagnetic centre in the i<sup>th</sup> electronic state and &lt;E<sub>i</sub>&gt; represents the energy of the i<sup>th</sup> state in <b>Hartrees</b>.</p>
 
 
-<p></p>
+<p>Examples of input files are provided in the subsection under the 'EJ_Calc' section.</p>
 
+<p></p>
 
 
 
