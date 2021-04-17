@@ -1,6 +1,5 @@
 <html><head></head><body>
-<h1>For Users</h1>
-<h2>Code execution </h2>
+<h1>Code execution for ej_calc</h1>
 
 <p>The execution needs to be done in two steps.</p>
 <br>
