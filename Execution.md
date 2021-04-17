@@ -3,33 +3,33 @@
 
 <p>The execution needs to be done in two steps.</p>
 <br>
-<p>(i)	The first step is to execute ej_calc_form. If the input files are file1 and file2, then the following command can be used:: </p>
-<pre>ej_calc_form file1 file2</pre>
+<p>(i)	The first step is to execute ej_calc_form. If the input files are File1 and File2, then the following command can be used:: </p>
+<pre>ej_calc_form File1 File2</pre>
 <p>It is necessary to run ej_calc_form to produce the singul file which is required to calculate the coupling constant using ej_calc_spin.</p>
 
 <br>
 <p>(ii)	This is followed by the execution of ej_calc_spin as:</p>
-<pre>ej_calc_spin file1 file2</pre>
+<pre>ej_calc_spin File1 File2</pre>
 <br>
 
-<p>file1 is the file containing the definition of the Hamiltonian.</p>
-<p>file2 is the file containing the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
-<p>The details about the coupling constants are printed in the files file1_form.out and file1_spin.out for formal spins and spin densities respectively.</p>
+<p>File1 is the file containing the definition of the Hamiltonian.</p>
+<p>File2 is the file containing the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
+<p>The details about the coupling constants are printed in the files File1_form.out and File1_spin.out for formal spins and spin densities respectively.</p>
 
 
 <h3>Alternative code execution</h3>
-<p>For ease, a bash script (j2suscep) has also provided in the bin directory that can be used to execute the codes. If the input files are file1 and file2, then the code ej_calc_form can be executed as follows:
+<p>For ease, a bash script (j2suscep) has also provided in the bin directory that can be used to execute the codes. If the input files are File1 and File2, then the code ej_calc_form can be executed as follows:
 </p>
-<pre>j2suscep -f file1 file2</pre>
+<pre>j2suscep -f File1 File2</pre>
 <p>The code ej_calc_spin can be executed as follows:</p>
-<pre>j2suscep -s file1 file2</pre>
+<pre>j2suscep -s File1 File2</pre>
 <p>The use of the '-s' tag leads to the execution of either ej_calc_spin (if a 'singul' file exists in the working directory), or both ej_calc_form and ej_calc_spin (if a 'singul' file does not exist in the working directory). Therefore, if one is only interested in J-values based on spin densities, the '-s' tag will suffice and there is no need to use the '-f' tag.</p>
 
 
 
 
 
-<p>The details of the format for file1 and file2 and an example of each are provided in the following discussion.</p>
+<p>The details of the format for File1 and File2 are provided in the following discussion.</p>
 <p></p>
 
 
@@ -96,10 +96,10 @@ The spin interactions for different J-values are separated by '****'. The line '
 
 <h1>Code execution for suscep</h1>
 
-<p>The execution of the suscep code requires three input files, and for input files named file1, file2 and file3, the suscep code can be executed in either of the following way:</p>
-<pre>suscep file1 file2 file3</pre>
+<p>The execution of the suscep code requires three input files, and for input files named File1, File2 and File3, the suscep code can be executed in either of the following way:</p>
+<pre>suscep File1 File2 File3</pre>
 <p> or </p>
-<pre>j2suscep -S file1 file2 file3</pre>
+<pre>j2suscep -S File1 File2 File3</pre>
 <p>The details of the format for the input files are given below:</p>
 
 
@@ -160,7 +160,7 @@ Step size
 </pre>
 
 
-<p>This is the format of File2. The first line has to state 'spin' and then the spin (number of unpaired electrons/2) on each paramagnetic centre is specified. This is followed by the definition of the g value which is then followed by the filed strength (in Oersted) and temperature (in Kelvin). The final term is the step size for temperature (in Kelvin).</p>
+<p>This is the format of File2. The first line has to state 'spin' and then the spin (number of unpaired electrons/2) on each paramagnetic centre is specified. This is followed by the definition of the g value which is then followed by the field strength (in Oersted) and temperature (in Kelvin). The final term is the step size for temperature (in Kelvin).</p>
 
 <p><b>Note:</b> The terms ‘magnetic centres’, ‘spin’, ‘No. of J values’, ‘g value’, ‘Hamiltonian’, ‘Field Strength’, 'Temperature range' and 'Step size' are case-sensitive.</p>
 
@@ -188,7 +188,7 @@ Hamiltonian (identical to File1 for both ej_calc and suscep); File2, which conta
 paramagnetic centre and the energy of different spin states (identical to File2 for ej_calc); and File3, which contains the additional information other 
 than the J-values required to calculate the temperature dependence of magnetic susceptibility (identical to File2 for suscep). The execution is performed as follows </p>
 
-<pre>j2suscep -a file1 file2 file3</pre>
+<pre>j2suscep -a File1 File2 File3</pre>
 
 <p>The j-values determined using the ej_calc_spin codes are written to a file named 'jvals' and are used for the calculation of the temperature dependence of magnetic susceptibility. </p>
 
