@@ -104,7 +104,7 @@ The spin interactions for different J-values are separated by '****'. The line '
 
 
 <br>
-<h2>Format of Input File1</h2>
+<h2>Format of File1</h2>
 <p>The format of this file is identical to File1 for ej_calc and is described below:</p>
 
 <pre>
@@ -139,7 +139,7 @@ The spin interactions for different J-values are separated by '****'. The line '
 
 
 
-<h2>Format of Input File2</h2>
+<h2>Format of File2</h2>
 <p>File2 contains the additional information other than the J-values required to calculate the temperature dependence of magnetic susceptibility and the format is as follows:</p>
 
 <pre>
@@ -166,7 +166,7 @@ Step size
 
 
 
-<h2>Format of Input File3</h2>
+<h2>Format of File3</h2>
 <p>This file contains the magnitude of J-values to be used for the determination of magnetic susceptibility. The format of this file is shown below:</p>
 <pre>
 J values
