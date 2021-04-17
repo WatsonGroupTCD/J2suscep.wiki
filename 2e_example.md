@@ -33,8 +33,6 @@ the details about the Hamiltonian.
 spin
 1.5
 1.5
-J values
--84.07
 g value
 2.02
 Field Strength
@@ -56,6 +54,12 @@ which is then followed by the magnitude of the field strength in Oersted units (
 be determined in the temperature range of 2-300 K with 1 K increments.</p>
 <p>This example input file and the resultant output file have also been provided as separate files in the package. </p>
 
+<h3> File3 (j-values)</h3>
+<pre>
+J values
+-84.07
+</pre>
+<br>
 
 <h2>Example 2</h2>
 This examples corresponds to a {Mn<sub>3</sub>} complex shown in Figure 2.
