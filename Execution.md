@@ -186,10 +186,17 @@ The first line contains the term ‘J values’ is followed by the strength of e
 
 
 <h1>Combined execution for ej_calc and suscep</h1>
-<p>Both the ej_calc and suscep codes can also be executed together. For this, again three files are required: File1, which contains the details about the
-Hamiltonian (identical to File1 for both ej_calc and suscep); File2, which contains information about the the value of spin operators for each 
-paramagnetic centre and the energy of different spin states (identical to File2 for ej_calc); and File3, which contains the additional information other 
-than the J-values required to calculate the temperature dependence of magnetic susceptibility (identical to File2 for suscep). The execution is performed as follows </p>
+<p>Both the ej_calc and suscep codes can also be executed together. For this, again three files are required:</p>
+
+<blockquote>
+<ol>
+<li>File1, which contains the details about the Hamiltonian (identical to File1 for both ej_calc and suscep).</li>
+<li>File2, which contains information about the the value of spin operators for each paramagnetic centre and the energy of different spin states (identical to File2 for ej_calc).</li>
+<li>File3, which contains the additional information other than the J-values required to calculate the temperature dependence of magnetic susceptibility (identical to File2 for suscep).</li>
+</ol>
+</blockquote>
+
+<p> The execution is performed as follows </p>
 
 <pre>j2suscep -a File1 File2 File3</pre>
 
