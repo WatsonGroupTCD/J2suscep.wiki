@@ -89,13 +89,18 @@ The spin interactions for different J-values are separated by '****'. The line '
 
 
 
+
+
+
+
+
 <h1>Code execution for suscep</h1>
 
-<p>The execution of the suscep code (for input files named file1, file2 and file3) is done in either of the following way:</p>
+<p>The execution of the suscep code requires three input files, and for input files named file1, file2 and file3, the suscep code can be executed in either of the following way:</p>
 <pre>suscep file1 file2 file3</pre>
 <p> or </p>
 <pre>j2suscep -S file1 file2 file3</pre>
-<p>The details of the format for the input file are given below:</p>
+<p>The details of the format for the input files are given below:</p>
 
 
 <br>
@@ -135,7 +140,7 @@ The spin interactions for different J-values are separated by '****'. The line '
 
 
 <h2>Format of Input File2</h2>
-<p>File2 contains the additional information required to calculate the temperature dependence of magnetic susceptibility and the format is as follows:</p>
+<p>File2 contains the additional information other than the J-values required to calculate the temperature dependence of magnetic susceptibility and the format is as follows:</p>
 
 <pre>
 spin
@@ -155,24 +160,24 @@ Step size
 </pre>
 
 
-<p>This is the format of File2. The first line has to state 'spin' and then the spin (number of unpaired electrons/2) on each paramagnetic centre is specified. The line 
-containing ‘J values’ is followed by the strength of each J-value (in cm<sup>-1</sup>) specified on separate lines. This is followed 
-by the definition of the g value which is then followed by the filed strength (in Oersted) and temperature (in Kelvin). The final term is the step size for temperature (in Kelvin).</p>
+<p>This is the format of File2. The first line has to state 'spin' and then the spin (number of unpaired electrons/2) on each paramagnetic centre is specified. This is followed by the definition of the g value which is then followed by the filed strength (in Oersted) and temperature (in Kelvin). The final term is the step size for temperature (in Kelvin).</p>
 
-<p><b>Note:</b> The terms ‘magnetic centres’, ‘spin’, ‘No. of J values’, ‘J-values’, ‘g value’, ‘Hamiltonian’, ‘Field Strength’, 'Temperature range' and 'Step size' are case-sensitive.</p>
+<p><b>Note:</b> The terms ‘magnetic centres’, ‘spin’, ‘No. of J values’, ‘g value’, ‘Hamiltonian’, ‘Field Strength’, 'Temperature range' and 'Step size' are case-sensitive.</p>
 
 
 
 <h2>Format of Input File3</h2>
 <p>This file contains the magnitude of J-values to be used for the determination of magnetic susceptibility. The format of this file is shown below:</p>
 <pre>
-J-values
+J values
 &lt;1st J-value (in cm-1)&gt;
 &lt;2nd J-value (in cm-1)&gt;
 &lt;3rd J-value (in cm-1)&gt;
 And so on
 </pre>
 
+The first line contains the term ‘J values’ is followed by the strength of each J-value (in cm<sup>-1</sup>) specified on separate lines.
+<p><b>Note:</b> The term ‘J values’ is case-sensitive.</p>
 <p></p>
 
 
