@@ -1,6 +1,7 @@
 <h2>Table of Contents</h2>
 <li><A HREF="j2suscep"><strong>J2suscep</strong></A>   </li>
 <li><A HREF="Installation"><strong>Installation Instructions</strong></A>   </li>
+<li><A HREF="Execution"><strong>Code Execution</strong></A>   </li>
 <li><A HREF="contribution"><strong>Contributing</strong></A>   </li>
 <h3> EJ_Calc </h3>
 <ul>
