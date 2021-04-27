@@ -192,7 +192,7 @@ The first line contains the term ‘J values’ is followed by the strength of e
 <ol>
 <li>File1, which contains the details about the Hamiltonian (see the format of File1 for both ej_calc and suscep).</li>
 <li>File2, which contains information about the the value of spin operators for each paramagnetic centre and the energy of different spin states (see the format of File2 for ej_calc).</li>
-<li>File3, which contains the additional information other than the J-values required to calculate the temperature dependence of magnetic susceptibility (see the format of [File3](#Format of File3) for suscep).</li>
+<li>File3, which contains the additional information other than the J-values required to calculate the temperature dependence of magnetic susceptibility (see the format of [File3](#format-of-file3) for suscep).</li>
 </ol>
 </blockquote>
 
