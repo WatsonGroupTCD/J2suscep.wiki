@@ -186,7 +186,7 @@ The first line contains the term ‘J values’ is followed by the strength of e
 
 
 <h1>Combined execution for ej_calc and suscep</h1>
-<p>Both the ej_calc and suscep codes can also be executed together. For this, again three files are required:</p>
+<p>Both the ej_calc and suscep codes can also be executed in one go. For this, again three files are required:</p>
 
 <blockquote>
 <ol>
