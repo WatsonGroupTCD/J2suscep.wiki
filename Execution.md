@@ -12,29 +12,29 @@
 <pre>ej_calc_spin File1 File2</pre>
 <br>
 
-<p>File1 contains the definition of the Hamiltonian.</p>
-<p>File2 contains the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
+<p><a href="#format-of-file1">File1</a> contains the definition of the Hamiltonian.</p>
+<p><a href="#format-of-file2">File2</a> contains the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
 <p>The details about the coupling constants are printed in the files File1_form.out and File1_spin.out for formal spins and spin densities respectively.</p>
 
-<p>The details of the format for File1 and File2 are provided later in this section.</p>
+<p>The details of the format for <a href="#format-of-file1">File1 and <a href="#format-of-file2">File2 are provided later in this section.</p>
 <p></p>
 
 <h1>Code execution for suscep</h1>
 
 <p>The execution of the suscep code requires three input files, and for input files named File1, File3 and File4, the suscep code can be executed in the following way:</p>
 <pre>suscep File1 File3 File4</pre>
-<p>File1 contains the definition of the Hamiltonian.</p>
-<p>File3 contains the additional information other than the J-values required to calculate the temperature dependence of magnetic susceptibility</p>
-<p>File4 contains the magnitude of J-values to be used for the determination of magnetic susceptibility</p>
+<p><a href="#format-of-file1">File1</a> contains the definition of the Hamiltonian.</p>
+<p><a href="#format-of-file3">File3</a> contains the additional information other than the J-values required to calculate the temperature dependence of magnetic susceptibility</p>
+<p><a href="#format-of-file4">File4</a> contains the magnitude of J-values to be used for the determination of magnetic susceptibility</p>
 <p>The temperature dependence of magnetic susceptibility is printed in the file File1.out.</p>
 <p>The details of the format for the input files are provided later in this section</p>
 
 
 
 <h1>Code execution using script</h1>
-<p>For ease, a bash script (j2suscep) has also provided in the bin directory that can be used to execute the codes.</p>
+<p>For ease, a bash script (j2suscep) has also provided in the bin directory that can be used to execute the codes separately or together as described below:</p>
 <h2> EJ_Calc <h2>
-<p>For input files File1 and File2, the code ej_calc_form can be executed as follows:
+<p>For input files <a href="#format-of-file1">File1</a> and <a href="#format-of-file2">File2</a>, the code ej_calc_form can be executed as follows:
 </p>
 <pre>j2suscep -f File1 File2</pre>
 <p>The code ej_calc_spin can be executed as follows:</p>
