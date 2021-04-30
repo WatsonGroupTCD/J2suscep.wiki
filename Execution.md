@@ -12,25 +12,27 @@
 <pre>ej_calc_spin File1 File2</pre>
 <br>
 
-<p>File1 is the file containing the definition of the Hamiltonian.</p>
-<p>File2 is the file containing the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
+<p>File1 contains the definition of the Hamiltonian.</p>
+<p>File2 contains the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
 <p>The details about the coupling constants are printed in the files File1_form.out and File1_spin.out for formal spins and spin densities respectively.</p>
 
-
-<h3>Alternative code execution</h3>
-<p>For ease, a bash script (j2suscep) has also provided in the bin directory that can be used to execute the codes. If the input files are File1 and File2, then the code ej_calc_form can be executed as follows:
-</p>
-<pre>j2suscep -f File1 File2</pre>
-<p>The code ej_calc_spin can be executed as follows:</p>
-<pre>j2suscep -s File1 File2</pre>
-<p>The use of the '-s' tag leads to the execution of either ej_calc_spin (if a 'singul' file exists in the working directory), or both ej_calc_form and ej_calc_spin (if a 'singul' file does not exist in the working directory). Therefore, if one is only interested in J-values based on spin densities, the '-s' tag will suffice and there is no need to use the '-f' tag.</p>
-
-
-
-
-
-<p>The details of the format for File1 and File2 are provided in the following discussion.</p>
+<p>The details of the format for File1 and File2 are provided later in this section.</p>
 <p></p>
+
+<h1>Code execution for suscep</h1>
+
+<p>The execution of the suscep code requires three input files, and for input files named File1, File3 and File4, the suscep code can be executed in the following way:</p>
+<pre>suscep File1 File3 File4</pre>
+<p>File1 contains the definition of the Hamiltonian.</p>
+<p>File3 contains the additional information other than the J-values required to calculate the temperature dependence of magnetic susceptibility</p>
+<p>File4 contains the magnitude of J-values to be used for the determination of magnetic susceptibility</p>
+<p>The details of the format for the input files are provided later in this section</p>
+
+
+
+<h1>Code execution using script</h1>
+
+
 
 
 <br>
@@ -95,13 +97,10 @@ The spin interactions for different J-values are separated by '****'. The line '
 
 
 
-<h1>Code execution for suscep</h1>
 
-<p>The execution of the suscep code requires three input files, and for input files named File1, File3 and File4, the suscep code can be executed in either of the following way:</p>
-<pre>suscep File1 File3 File4</pre>
 <p> or </p>
 <pre>j2suscep -S File1 File3 File4</pre>
-<p>The details of the format for the input files are given below:</p>
+
 
 
 <br>
@@ -201,6 +200,31 @@ The first line contains the term ‘J values’ is followed by the strength of e
 <pre>j2suscep -a File1 File2 File3</pre>
 
 <p>The j-values determined using the ej_calc_spin codes are written to a file named 'jvals' and are used for the calculation of the temperature dependence of magnetic susceptibility. </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h3>Alternative code execution</h3>
+<p>For ease, a bash script (j2suscep) has also provided in the bin directory that can be used to execute the codes. If the input files are File1 and File2, then the code ej_calc_form can be executed as follows:
+</p>
+<pre>j2suscep -f File1 File2</pre>
+<p>The code ej_calc_spin can be executed as follows:</p>
+<pre>j2suscep -s File1 File2</pre>
+<p>The use of the '-s' tag leads to the execution of either ej_calc_spin (if a 'singul' file exists in the working directory), or both ej_calc_form and ej_calc_spin (if a 'singul' file does not exist in the working directory). Therefore, if one is only interested in J-values based on spin densities, the '-s' tag will suffice and there is no need to use the '-f' tag.</p>
+
 
     
 </body></html>
