@@ -3,7 +3,7 @@
 
 <p>The execution needs to be done in two steps.</p>
 <br>
-<p>(i)	The first step is to execute ej_calc_form. If the input files are File1 and File2, then the following command can be used:: </p>
+<p>(i)	The first step is to execute ej_calc_form. If the input files are <a href="#format-of-file1">File1</a> and <a href="#format-of-file2">File2</a>, then the following command can be used:: </p>
 <pre>ej_calc_form File1 File2</pre>
 <p>It is necessary to run ej_calc_form to produce the singul file which is required to calculate the coupling constant using ej_calc_spin.</p>
 
@@ -21,7 +21,7 @@
 
 <h1>Code execution for suscep</h1>
 
-<p>The execution of the suscep code requires three input files, and for input files named File1, File3 and File4, the suscep code can be executed in the following way:</p>
+<p>The execution of the suscep code requires three input files, and for input files named <a href="#format-of-file1">File1</a>, <a href="#format-of-file3">File3</a> and <a href="#format-of-file4">File4</a>, the suscep code can be executed in the following way:</p>
 <pre>suscep File1 File3 File4</pre>
 <p><a href="#format-of-file1">File1</a> contains the definition of the Hamiltonian.</p>
 <p><a href="#format-of-file3">File3</a> contains the additional information other than the J-values required to calculate the temperature dependence of magnetic susceptibility.</p>
@@ -42,7 +42,7 @@
 <p>The use of the '-s' tag leads to the execution of either ej_calc_spin (if a 'singul' file exists in the working directory), or both ej_calc_form and ej_calc_spin (if a 'singul' file does not exist in the working directory). Therefore, if one is only interested in J-values based on spin densities, the '-s' tag will suffice and there is no need to use the '-f' tag.</p>
 
 <h2> Suscep <h2>
-<p>For input files File1, File3 and File4, the code suscep can be executed as follows:
+<p>For input files <a href="#format-of-file1">File1</a>, <a href="#format-of-file3">File3</a> and <a href="#format-of-file4">File4</a>, the code suscep can be executed as follows:
 <pre>j2suscep -S File1 File3 File4</pre>
 
 <h2> Combined execution <h2>
