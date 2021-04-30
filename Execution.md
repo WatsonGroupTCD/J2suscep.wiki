@@ -120,7 +120,7 @@ The spin interactions for different J-values are separated by '****'. The line '
 <p>Examples of this input file are provided in the <A HREF="1e_example">Example Input Files</A> subsection under the 'EJ_Calc' section.</p>
 
 <p></p>
-
+<br>
 
 
 <h2>Format of File3</h2>
@@ -148,7 +148,7 @@ Step size
 
 <p><b>Note:</b> The terms ‘magnetic centres’, ‘spin’, ‘No. of J values’, ‘g value’, ‘Hamiltonian’, ‘Field Strength’, 'Temperature range' and 'Step size' are case-sensitive.</p>
 <p>Examples of this input file are provided in the <A HREF="2e_example">Example Input Files</A> subsection under the 'Suscep' section.</p>
-
+<br>
 
 <h2>Format of File4</h2>
 <p>This file contains the magnitude of J-values to be used for the determination of magnetic susceptibility. The format of this file is shown below:</p>
