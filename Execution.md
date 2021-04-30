@@ -66,7 +66,7 @@
 
 <h1>Format of input files</h1>
 
-<h2>Format of File1 </h2>
+<h2>Format of File1</h2>
 <p>The format of this file is as follows:</p>
 
 <pre>
