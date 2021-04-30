@@ -16,7 +16,7 @@
 <p><a href="#format-of-file2">File2</a> contains the value of spin operators for each paramagnetic centre and the energy of different spin states.</p>
 <p>The details about the coupling constants are printed in the files File1_form.out and File1_spin.out for formal spins and spin densities respectively.</p>
 
-<p>The details of the format for <a href="#format-of-file1">File1 and <a href="#format-of-file2">File2 are provided later in this section.</p>
+<p>The details of the format for <a href="#format-of-file1">File1</a> and <a href="#format-of-file2">File2</a> are provided later in this section.</p>
 <p></p>
 
 <h1>Code execution for suscep</h1>
