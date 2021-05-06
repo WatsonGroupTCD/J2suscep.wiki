@@ -56,7 +56,7 @@
 </ol>
 </blockquote>
 
-<p> Although another file <a href="#format-of-file4">(File4)</a> is generally required for the execution of the suscep code, a combined execution of both codes generates this file automatically. The execution is performed as follows </p>
+<p> Although another file <a href="#format-of-file4">(File4)</a> is generally required for the execution of the suscep code, a combined execution of both codes generates this file automatically. The execution is performed as follows: </p>
 
 <pre>j2suscep -a File1 File2 File3</pre>
 
