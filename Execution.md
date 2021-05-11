@@ -34,12 +34,18 @@
 <h1>Code execution using script</h1>
 <p>For ease, a bash script (j2suscep) has also provided in the bin directory that can be used to execute the codes separately or together as described below:</p>
 <h2> EJ_Calc <h2>
-<p>For input files <a href="#format-of-file1">File1</a> and <a href="#format-of-file2">File2</a>, the code ej_calc_form can be executed as follows:
+
+<p>The code ej_calc_spin can be executed using the '-s' tag for input files <a href="#format-of-file1">File1</a> and <a href="#format-of-file2">File2</a> as follows:</p>
+<pre>j2suscep -s File1 File2</pre>
+<p>The use of the '-s' tag leads to the execution of either ej_calc_spin (if a 'singul' file exists in the working directory), or both ej_calc_form and ej_calc_spin (if a 'singul' file does not exist in the working directory). </p>
+
+
+<p>To execute the code ej_calc_form as a separate step, one can use the '-f' tag. For input files <a href="#format-of-file1">File1</a> and <a href="#format-of-file2">File2</a>, the execution can be performed as follows:
 </p>
 <pre>j2suscep -f File1 File2</pre>
-<p>The code ej_calc_spin can be executed as follows:</p>
-<pre>j2suscep -s File1 File2</pre>
-<p>The use of the '-s' tag leads to the execution of either ej_calc_spin (if a 'singul' file exists in the working directory), or both ej_calc_form and ej_calc_spin (if a 'singul' file does not exist in the working directory). Therefore, if one is only interested in J-values based on spin densities, the '-s' tag will suffice and there is no need to use the '-f' tag.</p>
+
+
+
 
 <h2> Suscep <h2>
 <p>For input files <a href="#format-of-file1">File1</a>, <a href="#format-of-file3">File3</a> and <a href="#format-of-file4">File4</a>, the code suscep can be executed as follows:
