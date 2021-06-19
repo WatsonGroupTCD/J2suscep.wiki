@@ -13,6 +13,7 @@
 </ol>
 </blockquote>
 
+<p><b>Note:>/b> It is being assumed that the paths to the utilities and codes described in this example are already added to the PATH variable.</p>
 
 <h2>Modelling Ferromagnetic and Broken Symmetry States</h2>
 
@@ -219,15 +220,33 @@ SDDALL
 
 <p>Once the calculations are completed, one can start extracting the data from the output files and arrange the data in the format required for <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file2"> File2</a>. <b> Make sure that the spin density and energy data being extracted corresponds to that after the system has been optimised.</b></p>
 
-<p>If one is interested in only the Mulliken densities, they may be copied from the .out/.log files and copied to File2 in the proper format. For <a href="https://gaussian.com/population/">Hirshfeld</a> charge analysis, one needs to include 'pop=Hirshfeld' keyword in the optimisation runs for the ferromagnetic and the broken symmetry states.</p>
-<p>Gaussian09 does not perform Bader analysis but it can be easily done using a code provided by the <a href="http://theory.cm.utexas.edu/henkelman/code/bader/"> Henkelman</a> group. To perform the Bader analysis, one needs to make use of the .chk files to create the formatted checkpoint (.fchk) files. For the above example, once the calculations for ferromagnetic and broken symmetry states are complete, one will have two .chk files - ferromangetic.chk and antiferro.chk. To create the .fchk files, the <a href="https://gaussian.com/formchk/">formchk</a> utility can be used as:</p>
-<pre>formchk ferromangetic.chk
-formchk antiferro.chk</pre>
+<p>The energy information can be easily extracted from the .out/.log files. For spin denisties, if one is interested in only the Mulliken densities, they may be copied from the .out/.log files and copied to File2 in the proper format. For <a href="https://gaussian.com/population/">Hirshfeld</a> charge analysis, one needs to include 'pop=Hirshfeld' keyword in the optimisation runs for the ferromagnetic and the broken symmetry states.</p>
+<p>Gaussian09 does not perform Bader analysis but it can be easily done using a code provided by the <a href="http://theory.cm.utexas.edu/henkelman/code/bader/"> Henkelman group</a>. To perform the Bader analysis, one needs to make use of the .chk files to create the formatted checkpoint (.fchk) files. For the above example, once the calculations for ferromagnetic and broken symmetry states are complete, one will have two .chk files - ferromagnetic.chk and antiferro.chk. To create the .fchk files, the <a href="https://gaussian.com/formchk/">formchk</a> utility can be used as:</p>
+<pre>
+formchk ferromagnetic.chk
+formchk antiferro.chk
+</pre>
 
 
-<p>Once the formatted checkpoint files are obtained, they are to generate the 'cube' files using the <a href="https://gaussian.com/cubegen/">cubegen</a> utility in gaussian.</p>
+<p>Once the formatted checkpoint files are obtained, they are used to generate the 'cube' files using the <a href="https://gaussian.com/cubegen/">cubegen</a> utility in gaussian. For both the .fchk files, two cube files - containing spin density and total electron density - will be generated as:</p>
+<pre>
+cubegen 2 spin=scf ferromagnetic.fchk ferromagnetic_spin.cube -4 
+cubegen 2 density=scf ferromagnetic.fchk ferromagnetic_tot_dens_fine.cube -4
+cubegen 2 spin=scf antiferro.fchk antiferro_spin.cube -4
+cubegen 2 density=scf antiferro.fchk antiferro_tot_dens_fine.cube -4
+</pre>
 
-<p></p>
+<p>The 'ferromagnetic_spin.cube' and 'antiferro_spin.cube' files contain information about the spin densities while the files 'ferromagnetic_tot_dens_fine.cube' and 'antiferro_tot_dens_fine.cube' contain information about the total electron densities. </p>
+<p>These '.cube' files are then used to perform Bader analysis as follow:</p>
+<pre>
+bader ferromagnetic_spin_fine.cube -ref ferromagnetic_tot_dens_fine.cube
+bader antiferro_spin_fine.cube -ref antiferro_tot_dens_fine.cube
+</pre>
+
+<p>This will generate a file called 'ACF.dat' containing the Bader spin densities for the different states. It must be kept in mind that the output file is always named ACF.dat with the bader code. Hence, it is necessary that the execution of the bader code for the various spin states in performed in a way to avoid overwriting of the output files.</p>
+
+
+<p>Once the energy and spin density information is obtained, one can create <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file2"> File2</a> which, alongwith <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file1"> File1</a>, <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file3"> File3</a> and <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file4"> File4</a>, can be then used to execute J2suscep.</p>
 
 
 </body></html>
