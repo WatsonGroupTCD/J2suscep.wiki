@@ -1,6 +1,16 @@
 <html><head></head><body>
 
-<p>This section describes how one can obtain the necessary data required to execute J2suscep using the available computational chemistry code <a href="https://gaussian.com/">Gaussian</a>. The example here corresponds to the system described as example1 under 'Example Input Files' subsection of <A HREF="1e_example">EJ_Calc</A> and <A HREF="2e_example">Suscep</A> in this manual.</p>
+<p>This section describes how one can obtain the necessary data required to execute J2suscep using the available computational chemistry code <a href="https://gaussian.com/">Gaussian</a>. The example here corresponds to the system described as example1 under 'Example Input Files' subsection of <A HREF="1e_example">EJ_Calc</A> and <A HREF="2e_example">Suscep</A> in this manual. The procedure can be summarised as follows:</p>
+
+<blockquote>
+<ol>
+<li>Model the ferromagnetic and broken symmetry states of the molecule under investigation.</li>
+<li>Extract the spin density data and the energy of the system from the generated output files.</li>
+<li>Use the spin density and energy data to prepare the input files for J2suscep.</li>
+<li>Run J2suscep.</li>
+</ol>
+</blockquote>
+
 
 <h1>Modelling Broken Symmetry States</h1>
 
