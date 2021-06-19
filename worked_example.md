@@ -246,7 +246,7 @@ bader antiferro_spin_fine.cube -ref antiferro_tot_dens_fine.cube
 <p>This will generate a file called 'ACF.dat' containing the Bader spin densities for the different states. It must be kept in mind that the output file is always named ACF.dat with the bader code. Hence, it is necessary that the execution of the bader code for the various spin states in performed in a way to avoid overwriting of the output files.</p>
 
 
-<p>Once the energy and spin density information is obtained, one can create <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file2"> File2</a> which, alongwith <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file1"> File1</a>, <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file3"> File3</a> and <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file4"> File4</a>, can be then used to execute J2suscep.</p>
+<p>Once the energy and spin density information is obtained, one can create <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file2"> File2</a> which should resemble the input file <a href="https://github.com/WatsonGroupTCD/J2suscep/blob/master/examples/ej_calc_form/example1/spin"> spin</a> provided as part of the repository. This, alongwith <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file1"> File1</a>, <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file3"> File3</a> and <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file4"> File4</a>, can be then used to execute J2suscep.</p>
 
 
 </body></html>
