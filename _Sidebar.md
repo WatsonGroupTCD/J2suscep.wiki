@@ -27,4 +27,4 @@
   </ul>
 </li>
 <li><A HREF="worked_example"><strong>Worked Example</strong></A>   </li>
-<h3><strong><a href="refs">References</a></strong><a href="refs"></a></h3>
+<li><a href="refs"><strong>References</a></strong></li>
