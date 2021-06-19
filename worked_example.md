@@ -1,5 +1,7 @@
 <html><head></head><body>
 
+<p>This section describes how one can obtain the necessary data required to execute J2suscep using the available computational chemistry code <a href="https://gaussian.com/">Gaussian</a>. The example here corresponds to the system described as example1 under the <A HREF="1e_example">EJ_Calc</A> and <A HREF="2e_example">Suscep</A> sections of this manual.</p>
+
 <h1>Modelling Broken Symmetry States</h1>
 
 
