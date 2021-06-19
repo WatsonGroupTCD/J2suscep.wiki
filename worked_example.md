@@ -2,7 +2,7 @@
 
 <h1>Worked Example</h1>
 
-<p>This section describes how one can obtain the necessary data required to execute J2suscep using the available computational chemistry code <a href="https://gaussian.com/">Gaussian</a>. The example here corresponds to the system described as example1 under 'Example Input Files' subsection of <A HREF="1e_example">EJ_Calc</A> and <A HREF="2e_example">Suscep</A> in this manual. The procedure can be summarised as follows:</p>
+<p>This section describes how one can obtain the necessary data required to prepare <a href="https://github.com/WatsonGroupTCD/J2suscep/wiki/Execution#format-of-file2"> File2</a> execute J2suscep using the available computational chemistry code <a href="https://gaussian.com/">Gaussian</a>. The example here corresponds to the system described as example1 under 'Example Input Files' subsection of <A HREF="1e_example">EJ_Calc</A> and <A HREF="2e_example">Suscep</A> in this manual. The procedure can be summarised as follows:</p>
 
 <blockquote>
 <ol>
@@ -213,9 +213,8 @@ SDDALL
 <p><b>Note:</b> Whenever running these calculations, make sure that the spin densities on the metal centres is close to what is expected. This can be done by looking up the Mullken spin densities which are printed by default in gaussian.  Unexpected spin values may indicate problems in the wavefunction optimisation.</p>
 
 <h2>Extracting spin density and energy data</h2>
-<p></p>
-
-<p></p>
+<p>Once the calculations are completed, one can start extracting the data from the output files. <b> Make sure that the spin density and energy data being extracted corresponds to that after the system has been optimised.</b></p>
+<p>If one is interested in only the Mulliken densities, they may be copied from the .out/.log files and </p>
 <p></p>
 <p></p>
 
