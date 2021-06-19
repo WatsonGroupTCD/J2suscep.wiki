@@ -30,5 +30,5 @@ Welcome to the J2suscep wiki!
   </ul>
 </li>
 <li><A HREF="worked_example"><strong>Worked Example</strong></A>   </li>
-<li><a href="refs">References</a></strong><a href="refs"></a></li>
+<li><a href="refs"><strong>References</a></strong></li>
 </body></html>
