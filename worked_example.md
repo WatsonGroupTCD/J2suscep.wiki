@@ -212,6 +212,13 @@ SDDALL
 <pre>g09 antifer_opt.com antifer_opt.out</pre>
 <p><b>Note:</b> Whenever running these calculations, make sure that the spin densities on the metal centres is close to what is expected. This can be done by looking up the Mullken spin densities which are printed by default in gaussian.  Unexpected spin values may indicate problems in the wavefunction optimisation.</p>
 
+<h2>Extracting spin density and energy data</h2>
+<p></p>
+
+<p></p>
+<p></p>
+<p></p>
+
 <p></p>
 
 
