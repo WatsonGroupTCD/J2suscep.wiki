@@ -116,6 +116,12 @@ and the various fragments. This is followed by the description of the atomic coo
 and the basis set information.</p>
 <p>The complete <a href="https://github.com/WatsonGroupTCD/J2suscep/blob/master/examples/gaussian_files/ferromagnetic.com">input</a> file is provided as part of the repository.</p>
 <br>
+<p>To run the calculation using gaussian09, the following command can be used (assuming that the input file name is ferromagnetic.com):</p>
+<pre>g09 ferromagnetic.com ferromagnetic.out</pre>
+<p>This will generate a file called 'ferromagnetic.out' which will contain information in human readable format. Another file called 'ferromagnetic.chk' containing structure and wavefunction information in binary form will also be generated. </p>
+<p><b>Note:</b> The '.com' prefix works for the Linux version of gaussian09 but for the windows version, the input file may have to be named ferromagnetic.gjf and the generated output file will have a 'log' suffix. The execution can be performed as follows:</p>
+<pre>g09 ferromagnetic.gjf ferromagnetic.log</pre>
+
 
 <h3>Antiferromagnetic state</h3>
 
