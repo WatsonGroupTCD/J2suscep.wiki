@@ -13,7 +13,7 @@
 </ol>
 </blockquote>
 
-<p><b>Note:>/b> It is being assumed that the paths to the utilities and codes described in this example are already added to the PATH variable.</p>
+<p><b>Note:</b> It is being assumed that the paths to the utilities and codes described in this example are already added to the PATH variable.</p>
 
 <h2>Modelling Ferromagnetic and Broken Symmetry States</h2>
 
