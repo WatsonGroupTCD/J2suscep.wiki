@@ -120,10 +120,9 @@ and the basis set information.</p>
 <p>The complete <a href="https://github.com/WatsonGroupTCD/J2suscep/blob/master/examples/gaussian_files/ferromagnetic.com">input</a> file is provided as part of the repository.</p>
 <br>
 <p>To run the calculation using gaussian09, the following command can be used (assuming that the input file name is ferromagnetic.com):</p>
-<pre>g09 ferromagnetic.com ferromagnetic.out</pre>
+<pre>g09 < ferromagnetic.com > ferromagnetic.out</pre>
 <p>This will generate a file called 'ferromagnetic.out' which will contain information in human readable format. Another file called 'ferromagnetic.chk' containing structure and wavefunction information in binary form will also be generated. </p>
-<p><b>Note:</b> The '.com' prefix works for the Linux version of gaussian09 but for the windows version, the input file may have to be named ferromagnetic.gjf and the generated output file will have a 'log' suffix. The execution can be performed as follows:</p>
-<pre>g09 ferromagnetic.gjf ferromagnetic.log</pre>
+
 
 
 <h3>Antiferromagnetic state</h3>
@@ -161,7 +160,7 @@ SDDALL
 <p>The term ‘guess=(only,fragment=3)’ on the second line sets up the guess calculation with three fragments 
 (which is the total number of fragments specified in this system). The term ‘pop=minimal’ controls the amount of data 
 written in the log file and is not mandatory for the proper execution of this calculation. The execution (assuming the input file name to be 'antifer_guess.com') is performed in the same manner as for the ferromagnetic state:</p>
-<pre>g09 antifer_guess.com antifer_guess.out</pre>
+<pre>g09 < antifer_guess.com > antifer_guess.out</pre>
 
 
 <p>Once the guess wavefunction is generated, it is analysed for any instability using the following <a href="https://github.com/WatsonGroupTCD/J2suscep/blob/master/examples/gaussian_files/antifer_stab.com">input</a> file:</p>
@@ -187,7 +186,7 @@ SDDALL
 The term ‘stable=opt’ on the fourth line specifies that this calculation checks for the stability of the wavefunction and 
 optimise it if any instability is found. The calculation updates the information in the checkpoint file antiferro.chk.</p>
 <p>The execution (assuming the input file name to be 'antifer_stab.com') is performed as follows:</p>
-<pre>g09 antifer_stab.com antifer_stab.out</pre>
+<pre>g09 < antifer_stab.com > antifer_stab.out</pre>
 <p>Once the wavefunction is optimised, it can be used to optimise the geometry using the following <a href="https://github.com/WatsonGroupTCD/J2suscep/blob/master/examples/gaussian_files/antifer_opt.com">input</a> file:</p>
 
 <pre>
@@ -210,7 +209,7 @@ SDDALL
 
 <p>Again, the checkpoint file from the previous calculation is being read here for geometry optimisation.</p>
 <p>The execution (assuming the input file name to be 'antifer_opt.com') is performed as follows:</p>
-<pre>g09 antifer_opt.com antifer_opt.out</pre>
+<pre>g09 < antifer_opt.com > antifer_opt.out</pre>
 <p><b>Note:</b> Whenever running these calculations, make sure that the spin densities on the metal centres is close to what is expected. This can be done by looking up the Mullken spin densities which are printed by default in gaussian.  Unexpected spin values may indicate problems in the wavefunction optimisation.</p>
 
 
